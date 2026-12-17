@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
-import { Activity, Lock, Moon, Network, ShieldCheck, Sun } from "lucide-react";
+import { Activity, Lock, Moon, Network, Sun } from "lucide-react";
+import logoDark from "./assets/logo-dark.png";
+import logoLight from "./assets/logo-light.png";
 import { fetchCampaigns, fetchDashboard, fetchHealth, fetchSamples } from "./api";
 import CitizenView from "./components/CitizenView";
 import ScamDnaExplorer from "./components/ScamDnaExplorer";
@@ -74,16 +76,21 @@ export default function App() {
       {/* Header with shadcn Switch (Light/Dark) & shadcn Tabs (Citizen View | Authority Portal) */}
       <header className="sticky top-0 z-20 bg-white/95 dark:bg-slate-900/95 border-b border-slate-200 dark:border-slate-800 backdrop-blur-sm transition-colors duration-150">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5">
-            <ShieldCheck className="w-6 h-6 text-emerald-600 dark:text-emerald-400 shrink-0" />
-            <div>
-              <h1 className="text-lg sm:text-xl font-bold tracking-tight text-slate-900 dark:text-white leading-none">
-                {t.brandName}
-              </h1>
-              <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">
-                {t.brandTagline}
-              </p>
-            </div>
+          <div className="flex items-center gap-3">
+            <img
+              src={logoLight}
+              alt={t.brandName}
+              className="h-11 sm:h-12 w-auto shrink-0 select-none dark:hidden"
+            />
+            <img
+              src={logoDark}
+              alt={t.brandName}
+              className="hidden h-11 sm:h-12 w-auto shrink-0 select-none dark:block"
+            />
+            <h1 className="sr-only">{t.brandName}</h1>
+            <p className="hidden sm:block text-xs text-slate-600 dark:text-slate-400 max-w-xs leading-snug border-l border-slate-200 dark:border-slate-700 pl-3">
+              {t.brandTagline}
+            </p>
           </div>
 
           <div className="flex items-center gap-2.5">
