@@ -5,13 +5,11 @@
 * **Who it's for:** Everyday Indian smartphone users (especially families and elders receiving regional WhatsApp/SMS forwards) and cybercrime analysts (I4C / State Police) tracking cross-state scam waves.
 * **Languages supported & tested:** Accepts messages in all **22 scheduled Indian languages + English** via Param 2 Embedding; quantitatively benchmarked on **English, Hindi, Hinglish, Kannada, and Tamil**; UI safety instructions localized in **10 Indian languages** (`English`, `हिन्दी`, `ಕನ್ನಡ`, `தமிழ்`, `मराठी`, `বাংলা`, `తెలుగు`, `ગુજરાતી`, `മലയാളം`, `ਪੰਜਾਬੀ`).
 
-> **Why Embeddings-Only Beats LLMs for Scam Defense:** In cybercrime, generative LLMs hallucinate fake legal advice, invent wrong helpline numbers, or project false confidence. SCAMTRACE is **zero-hallucination, deterministic, and evidence-first**—every citizen warning and action step is grounded verbatim in an indexed official **I4C, RBI, or PIB** advisory.
-
 ### The Real-World Problem: Native-Language Scams vs. General AI Chatbots
 
 * **Why Scammers Use Native Languages:** Fraudsters intentionally send WhatsApp and SMS lures in the victim's own mother tongue (*e.g., an urgent Tamil power-cut notice, a Kannada Digital Arrest threat, or Hinglish Bank KYC panic*) because regional phrasing feels genuine and catches families and elders off guard.
-* **Why ChatGPT & Generic AI Bots Fall Short:** General-purpose LLMs face Indic script/slang barriers, add multi-step translation fragility, risk hallucinating legal guidance, and carry **high token costs and latency** when analyzing millions of citizen forwards across India.
-* **Why BharatGen Param 2 Embedding Solves Both:** **Param 2 Embedding** understands all **22 scheduled Indian languages + English** natively in one vector space—matching a Tamil, Kannada, or Hindi forward directly against an English I4C/RBI advisory with **zero generative token bloat** and **tiny compute cost**. SCAMTRACE then displays **short, crystal-clear action suggestions in the user's own language** across 10 localized UI scripts (`Call 1930`, `Report on Chakshu`, and official proof).
+* **Why ChatGPT & Generic AI Bots Fall Short:** General-purpose LLMs face Indic script/slang barriers, add multi-step translation fragility, risk hallucinating fake legal advice or wrong helpline numbers, and carry **high token costs and latency** when analyzing millions of citizen forwards across India.
+* **Why BharatGen Param 2 Embedding Solves Both:** **Param 2 Embedding** understands all **22 scheduled Indian languages + English** natively in one vector space—matching a Tamil, Kannada, or Hindi forward directly against an English I4C, RBI, or PIB advisory with **zero hallucinations, zero generative token bloat, and tiny compute cost**. SCAMTRACE then displays **short, deterministic, evidence-first action suggestions in the user's own language** across 10 localized UI scripts (`Call 1930`, `Report on Chakshu`, and verbatim official proof).
 
 ---
 
@@ -19,7 +17,6 @@
 
 - **Live Web App (Vercel):** https://scamtrace1.vercel.app
 - **Backend API Health (Render):** https://scamtrace-5m6c.onrender.com/health — **(Note: Render free tier may take 30–50s to wake up on the first request.)**
-- **5-Step Walkthrough Video (`extra/`):** [extra/scamtrace-5step-walkthrough.webm](extra/scamtrace-5step-walkthrough.webm) *(no-voiceover screen recording clicking through the full 5-step judge flow)*
 - **Post-9 PM / API Expiry Resilience:** Pre-computed Param 2 query vectors for all 6 built-in demo samples (`SMP-01`–`SMP-06`) are stored in [data/sample_vectors.json](data/sample_vectors.json). If the event API key returns HTTP `401`/`403` after submissions close, `Param2Client` automatically falls back to the cached Param 2 vector for built-in samples and surfaces a visible **`Cached Param 2 vector — event API key expired`** badge in Citizen View so judges can run the entire 5-step walkthrough anytime. *(Custom user messages still require an active key and fail closed with HTTP `502` rather than fabricating matches.)*
 
 ### UI Screenshots (`extra/`)
@@ -142,12 +139,11 @@ Prefix-slicing `param2-embedding` vectors and re-L2-normalizing via NumPy achiev
   - **BOOM FactCheck** (`https://www.boomlive.in/fact-check`) — 2 attributed records
   - **Alt News** (`https://www.altnews.in/`) — 1 attributed record
 - **Illustrative Demo Seeds Disclosure:** The **9 seeded Scam DNA reports** (`DEMO-001`–`DEMO-009` across `DNA-001`–`DNA-003`) preloaded in `backend/database/scamtrace.db` are synthetic illustrative examples strictly tagged `"is_demo_seed": true` in API responses and badged **`Illustrative demo`** in the Authority Portal. Full policy in [docs/data_provenance.md](docs/data_provenance.md).
-- **Open-Source UI & Security Tooling Credits:** Built with **React**, **Vite**, **Tailwind CSS**, **shadcn/ui** (Radix UI Tabs/Switch/Accordion), **Recharts**, **Lucide icons**, and **@react-bits** (`CountUp`); audited with **impeccable**, **kill-ai-slop**, **Bandit** (`0` High/Medium issues), **pip-audit** (`0` CVEs), **npm audit** (`0` CVEs), **Semgrep CE** (`0` findings), and **Gitleaks** (`0` secrets in git).
+- **Open-Source UI & Security Tooling Credits:** Built with **React**, **Vite**, **Tailwind CSS**, **shadcn/ui** (Radix UI Tabs/Switch/Accordion), **Recharts**, **Lucide icons**, and **@react-bits** (`CountUp`); audited with **Bandit** (`0` High/Medium issues), **pip-audit** (`0` CVEs), **npm audit** (`0` CVEs), **Semgrep CE** (`0` findings), and **Gitleaks** (`0` secrets in git).
 - **Submission Verification Checklist:**
   - `.env` is excluded via `.gitignore` (only [.env.example](.env.example) is tracked; verified clean via `gitleaks`).
-  - [docs/evaluation.md](docs/evaluation.md), [data/evaluation/eval_suite.json](data/evaluation/eval_suite.json), and `extra/` visual proofs are committed in Git.
+  - [docs/evaluation.md](docs/evaluation.md), [data/evaluation/eval_suite.json](data/evaluation/eval_suite.json), and `extra/` UI screenshots are committed in Git.
   - Zero hidden AI models or unauthorized API endpoints verified across codebase.
-  - Remember to confirm your GitHub repository visibility is **Public** before submitting.
 
 ---
 
