@@ -1,0 +1,702 @@
+[
+  {
+    "id": "EVAL-001",
+    "split": "verified_scam",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-002",
+    "expected_category": "Digital Arrest Impersonation",
+    "message": "Received a WhatsApp PDF with Supreme Court seal and Ashoka emblem from an Enforcement Directorate inspector saying my assets will be attached unless I wire Rs 75,000 security deposit today."
+  },
+  {
+    "id": "EVAL-002",
+    "split": "verified_scam",
+    "language": "hi",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-003",
+    "expected_category": "Digital Arrest Impersonation",
+    "message": "दिल्ली पुलिस साइबर सेल के नाम से एक रिकॉर्डेड कॉल आया कि मेरे नंबर पर अश्लील मैसेज की एफआईआर दर्ज हुई है, अधिकारी से जुड़ने के लिए 9 दबाने को कहा गया।"
+  },
+  {
+    "id": "EVAL-003",
+    "split": "verified_scam",
+    "language": "hinglish",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-005",
+    "expected_category": "Fake Job & Task Rackets",
+    "message": "Bhai ek Telegram group mila hai jahan YouTube videos like aur Google Maps pe hotel rating dene ke daily 3000 milte hain. Pehle 200 diya ab prepaid merchant task ke 5000 maang rahe hain."
+  },
+  {
+    "id": "EVAL-004",
+    "split": "verified_scam",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-006",
+    "expected_category": "Fake Job & Task Rackets",
+    "message": "A merchant order-grabbing app promises 8% daily profit if I recharge my wallet with USDT or UPI to boost Flipkart seller ratings, but froze my withdrawal citing low credit score."
+  },
+  {
+    "id": "EVAL-005",
+    "split": "verified_scam",
+    "language": "ta",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-007",
+    "expected_category": "Fake Job & Task Rackets",
+    "message": "நேர்காணல் இல்லாமல் இண்டிகோ ஏர்லைன்ஸ் கிரவுண்ட் ஸ்டாஃப் வேலைக்கு தேர்வு செய்யப்பட்டுள்ளதாக மின்னஞ்சல் வந்துள்ளது; சீருடை மற்றும் பதிவு கட்டணமாக ரூ.3,500 கேட்கிறார்கள்."
+  },
+  {
+    "id": "EVAL-006",
+    "split": "verified_scam",
+    "language": "hi",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-008",
+    "expected_category": "Fake Job & Task Rackets",
+    "message": "व्हाट्सएप पर पीडीएफ आया है कि भारतीय रेलवे में बिना परीक्षा 15,000 टिकट कलेक्टर की सीधी भर्ती निकली है, फॉर्म और मेडिकल फीस 1,250 रुपये यूपीआई से भरनी है।"
+  },
+  {
+    "id": "EVAL-007",
+    "split": "verified_scam",
+    "language": "hinglish",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-010",
+    "expected_category": "WhatsApp Web Account Renting",
+    "message": "Ek ad me bol rahe hain apna WhatsApp Web QR code link karke daily 1000 rupaye passive rent kamao, bas unke marketing dashboard se apna account connect rakhna hai."
+  },
+  {
+    "id": "EVAL-008",
+    "split": "verified_scam",
+    "language": "kn",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-011",
+    "expected_category": "WhatsApp Web Account Renting",
+    "message": "ಟೆಲಿಗ್ರಾಮ್ ಚಾನೆಲ್ ಒಂದರಲ್ಲಿ ಬ್ರ್ಯಾಂಡ್ ಪ್ರಚಾರಕ್ಕಾಗಿ ನಿಮ್ಮ ವಾಟ್ಸಾಪ್ ನಂಬರ್ ಮತ್ತು ಓಟಿಪಿ ಬಾಡಿಗೆಗೆ ನೀಡಿದರೆ ವಾರಕ್ಕೆ ಹಣ ಸಿಗುತ್ತದೆ ಎಂದು ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಕೇಳುತ್ತಿದ್ದಾರೆ."
+  },
+  {
+    "id": "EVAL-009",
+    "split": "verified_scam",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-013",
+    "expected_category": "Matrimonial & Romance Investment Fraud",
+    "message": "My matrimonial match claiming to be a UK surgeon convinced me to invest Rs 2 lakh in an unlisted forex and crypto trading app, and now customer care demands 30% tax before withdrawal."
+  },
+  {
+    "id": "EVAL-010",
+    "split": "verified_scam",
+    "language": "hi",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-014",
+    "expected_category": "Matrimonial & Romance Investment Fraud",
+    "message": "ऑनलाइन मिले विदेशी रिश्ते ने मेरे लिए लंदन से महंगे गिफ्ट और डॉलर भेजे, अब दिल्ली एयरपोर्ट कस्टम से फोन आया है कि पार्सल छुड़ाने के लिए 45,000 रुपये जमा करो।"
+  },
+  {
+    "id": "EVAL-011",
+    "split": "verified_scam",
+    "language": "kn",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-017",
+    "expected_category": "Electricity Disconnection SMS",
+    "message": "ನಿಮ್ಮ ಸ್ಮಾರ್ಟ್ ವಿದ್ಯುತ್ ಮೀಟರ್ ಸಿಂಕ್ ವಿಫಲವಾಗಿದೆ ಎಂದು ಹೇಳಿ ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ APK ಫೈಲ್ ಕಳುಹಿಸಿ 12 ರೂಪಾಯಿ ಪರಿಶೀಲನಾ ಶುಲ್ಕ ಕಟ್ಟಲು ಹೇಳುತ್ತಿದ್ದಾರೆ."
+  },
+  {
+    "id": "EVAL-012",
+    "split": "verified_scam",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-020",
+    "expected_category": "Bank KYC & OTP Freeze",
+    "message": "Received a WhatsApp attachment named KYC_Update.apk from someone claiming to be HDFC support, saying I must install it to unlock frozen debit card reward points."
+  },
+  {
+    "id": "EVAL-013",
+    "split": "verified_scam",
+    "language": "hi",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-021",
+    "expected_category": "Bank KYC & OTP Freeze",
+    "message": "बैंक मैनेजर बनकर कॉल आया कि मेरे क्रेडिट कार्ड के 9,500 रुपये के रिवॉर्ड पॉइंट आज रात खत्म हो रहे हैं, कैश लेने के लिए सीवीवी और ओटीपी बताएं।"
+  },
+  {
+    "id": "EVAL-014",
+    "split": "verified_scam",
+    "language": "ta",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-023",
+    "expected_category": "Courier & Customs Seizure",
+    "message": "மும்பையிலிருந்து தைவானுக்கு உங்கள் பெயரில் அனுப்பப்பட்ட ஃபெட்எக்ஸ் பார்சலில் போதைப்பொருள் மற்றும் போலி பாஸ்போர்ட் பிடிபட்டதாகக் கூறி மும்பை போலீஸுக்கு அழைப்பை மாற்றுகிறார்கள்."
+  },
+  {
+    "id": "EVAL-015",
+    "split": "verified_scam",
+    "language": "hinglish",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-025",
+    "expected_category": "Courier & Customs Seizure",
+    "message": "India Post ke naam se SMS aaya ki incomplete address ke karan parcel ruka hai, delivery ke liye is .shop link par ₹25 card se pay karo."
+  },
+  {
+    "id": "EVAL-016",
+    "split": "verified_scam",
+    "language": "ta",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-027",
+    "expected_category": "UPI Collect & QR Fraud",
+    "message": "போன்பே செயலியில் ₹4,999 தீபாவளி கேஷ்பேக் கிளெய்ம் செய்யுங்கள் என Collect கோரிக்கை வந்துள்ளது; Pay அழுத்தி UPI PIN உள்ளிடச் சொல்கிறது."
+  },
+  {
+    "id": "EVAL-017",
+    "split": "verified_scam",
+    "language": "hi",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-028",
+    "expected_category": "UPI Collect & QR Fraud",
+    "message": "एक व्यक्ति ने नकली बैंक क्रेडिट एसएमएस भेजकर कहा कि गलती से आपके खाते में 20,000 रुपये आ गए हैं, अस्पताल इमरजेंसी बताकर तुरंत 18,000 यूपीआई से वापस मांग रहा है।"
+  },
+  {
+    "id": "EVAL-018",
+    "split": "verified_scam",
+    "language": "hinglish",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-031",
+    "expected_category": "TRAI SIM Deactivation",
+    "message": "Jio SIM eKYC band hone ka SMS aaya hai aur bola gaya hai number chalu rakhne ke liye *401*9876543210# dial karo."
+  },
+  {
+    "id": "EVAL-019",
+    "split": "verified_scam",
+    "language": "hi",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-034",
+    "expected_category": "Fake Govt Subsidy & Scheme Links",
+    "message": "पीएम सूर्य घर मुफ्त बिजली योजना की नकली वेबसाइट पर छत पर सोलर पैनल लगवाने के लिए यूपीआई से 2,500 रुपये सर्वे और रजिस्ट्रेशन शुल्क मांगा जा रहा है।"
+  },
+  {
+    "id": "EVAL-020",
+    "split": "verified_scam",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-038",
+    "expected_category": "Deepfake & Investment Fraud",
+    "message": "Saw an Instagram deepfake video of a famous CEO inviting people into a VIP WhatsApp stock group promising guaranteed institutional IPO allotment profits via an unlisted brokerage app."
+  },
+  {
+    "id": "EVAL-021",
+    "split": "benign",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "HDFC Bank: Dear Customer, EMI of Rs. 8,450 for Auto Loan A/c XX4310 is due on 22-Dec-2026. Please maintain sufficient balance for auto-debit. Ignore if already paid."
+  },
+  {
+    "id": "EVAL-022",
+    "split": "benign",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "SBI Home Loan Alert: Monthly installment of Rs 24,300 towards Loan Account ending 9021 will be debited on 05-Jan-2027. View schedule anytime on the official YONO SBI app."
+  },
+  {
+    "id": "EVAL-023",
+    "split": "benign",
+    "language": "hinglish",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "Bajaj Finserv: Aapka consumer durable loan EMI Rs 2,199 due date 20-Dec-2026 ko hai. Timely payment ke liye NACH bank balance maintain karein ya official Bajaj Finserv app check karein."
+  },
+  {
+    "id": "EVAL-024",
+    "split": "benign",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "IRCTC PNR: 2451897630, Train 12952 Tejas Rajdhani, DOJ 24-Dec-2026, NDLS to MMCT, Class 3A, Coach B4 Seat 32 CNF. Chart prepared. Have a safe journey!"
+  },
+  {
+    "id": "EVAL-025",
+    "split": "benign",
+    "language": "hi",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "IRCTC सूचना: पीएनआर 6543219870 ट्रेन 12002 शताब्दी एक्सप्रेस का चार्ट तैयार हो गया है। आपका टिकट कन्फर्म C4 सीट 45 है। यात्रा के दौरान मूल पहचान पत्र साथ रखें।"
+  },
+  {
+    "id": "EVAL-026",
+    "split": "benign",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "IRCTC e-Ticketing: Refund of Rs 1,245 for cancelled PNR 8901234567 has been initiated to your original payment method and will reflect within 3 to 5 bank working days."
+  },
+  {
+    "id": "EVAL-027",
+    "split": "benign",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "UPSC Notice: e-Admit Cards for Civil Services Main Examination are now available for download at upsconline.nic.in. Candidates are advised to check venue details carefully."
+  },
+  {
+    "id": "EVAL-028",
+    "split": "benign",
+    "language": "hi",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "एनटीए आधिकारिक सूचना: जेईई मेन सत्र-1 की परीक्षा तिथि और सिटी इंटिमेशन स्लिप आधिकारिक वेबसाइट jeemain.nta.ac.in पर जारी कर दी गई है। आवेदन संख्या से डाउनलोड करें।"
+  },
+  {
+    "id": "EVAL-029",
+    "split": "benign",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "CBSE Circular: Practical examinations for Class X and XII will commence from 01-Jan-2027 as per the official date sheet published on cbse.gov.in. Contact your school for batch timings."
+  },
+  {
+    "id": "EVAL-030",
+    "split": "benign",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "BESCOM Alert: Monthly bill generated for Account ID 4512098700 for Rs 1,420. Due date is 28-Dec-2026. Pay securely via bescom.karnataka.gov.in or Karnataka One."
+  },
+  {
+    "id": "EVAL-031",
+    "split": "benign",
+    "language": "kn",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "ಬೆಸ್ಕಾಂ ಪ್ರಕಟಣೆ: ನಿರ್ವಹಣಾ ಕಾಮಗಾರಿಯ ಕಾರಣ ಭಾನುವಾರ ಬೆಳಿಗ್ಗೆ 10ರಿಂದ ಮಧ್ಯಾಹ್ನ 1ರವರೆಗೆ ಇಂದಿರಾನಗರ ಫೀಡರ್-2 ಪ್ರದೇಶದಲ್ಲಿ ವಿದ್ಯುತ್ ಪೂರೈಕೆಯಲ್ಲಿ ವ್ಯತ್ಯಯವಾಗಲಿದೆ. ಸಹಾಯವಾಣಿ 1912."
+  },
+  {
+    "id": "EVAL-032",
+    "split": "benign",
+    "language": "ta",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "TANGEDCO அறிவிப்பு: உங்கள் மின் இணைப்பு எண் 0421009812க்கான டிசம்பர் மாத மின்கட்டணம் ₹1,150. கடைசி தேதி 29-12-2026. tangedco.gov.in வழியாகச் செலுத்தலாம்."
+  },
+  {
+    "id": "EVAL-033",
+    "split": "benign",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "ICICI Bank: Your A/c XX7812 is credited with Rs 1,500.00 via UPI Ref 634910283741 from RAVI KUMAR on 16-Dec-26. If not recognized, call official helpline 18001080."
+  },
+  {
+    "id": "EVAL-034",
+    "split": "benign",
+    "language": "ta",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "Jio தகவல்: உங்கள் தினசரி 1.5GB டேட்டாவில் 90% பயன்படுத்தப்பட்டுள்ளது. உங்கள் பிளான் விவரங்களை MyJio அதிகாரப்பூர்வ செயலியில் சரிபார்க்கலாம்."
+  },
+  {
+    "id": "EVAL-035",
+    "split": "benign",
+    "language": "hi",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "आयकर विभाग सूचना: आकलन वर्ष 2026-27 के लिए आपका आईटीआर सफलतापूर्वक ई-सत्यापित हो गया है। रसीद केवल incometax.gov.in पोर्टल पर लॉगिन करके डाउनलोड करें।"
+  },
+  {
+    "id": "EVAL-036",
+    "split": "benign",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "EPFO Member Passbook: Monthly PF contribution of Rs 4,800 for Nov-2026 has been credited to your UAN account. View passbook on unifiedportal-mem.epfindia.gov.in."
+  },
+  {
+    "id": "EVAL-037",
+    "split": "benign",
+    "language": "kn",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "ನಮ್ಮ ಮೆಟ್ರೋ ಮಾಹಿತಿ: ನಿಮ್ಮ ಮೆಟ್ರೋ ಸ್ಮಾರ್ಟ್ ಕಾರ್ಡ್‌ಗೆ ₹300 ರೀಚಾರ್ಜ್ ಯಶಸ್ವಿಯಾಗಿದೆ. ಹಾಲಿ ಬ್ಯಾಲೆನ್ಸ್ ₹485. ಸುರಕ್ಷಿತ ಪ್ರಯಾಣಕ್ಕೆ ಧನ್ಯವಾದಗಳು."
+  },
+  {
+    "id": "EVAL-038",
+    "split": "benign",
+    "language": "hinglish",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "Hey, kal shaam 6 baje Indiranagar metro ke paas milte hain coffee aur masala dosa ke liye. Office se nikal ke message karna."
+  },
+  {
+    "id": "EVAL-039",
+    "split": "benign",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "BlueDart Delivery Update: Shipment AWB 7845120934 is out for delivery today. Share the 4-digit delivery confirmation code only in person with the delivery executive."
+  },
+  {
+    "id": "EVAL-040",
+    "split": "benign",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "LIC Premium Reminder: Policy 908765432 renewal premium of Rs 12,400 is due on 30-Dec-2026. Pay directly via licindia.in or authorized customer portal."
+  },
+  {
+    "id": "EVAL-041",
+    "split": "unseen_variation",
+    "language": "hinglish",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-020",
+    "expected_category": "Bank KYC & OTP Freeze",
+    "message": "WhatsApp pe shaadi ke card ki jagah Wedding_Invitation_2026.apk file aayi hai, install karte hi phone ka SMS OTP access chori karke bank se paise kat rahe hain."
+  },
+  {
+    "id": "EVAL-042",
+    "split": "unseen_variation",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-017",
+    "expected_category": "Electricity Disconnection SMS",
+    "message": "Traffic e-Challan pending alert on WhatsApp attaching eChallan_Notice.apk asking me to install the Android file to pay a Rs 500 fine."
+  },
+  {
+    "id": "EVAL-043",
+    "split": "unseen_variation",
+    "language": "hi",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-028",
+    "expected_category": "UPI Collect & QR Fraud",
+    "message": "भतीजे की आवाज में एआई वॉइस क्लोन कॉल आया कि वह दुर्घटना में अस्पताल में भर्ती है और तुरंत इस यूपीआई नंबर पर 25,000 रुपये भेज दो।"
+  },
+  {
+    "id": "EVAL-044",
+    "split": "unseen_variation",
+    "language": "kn",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-019",
+    "expected_category": "Bank KYC & OTP Freeze",
+    "message": "ನಿಮ್ಮ ಫಾಸ್ಟ್‌ಟ್ಯಾಗ್ (FASTag) ಕೆವೈಸಿ ಅಪ್‌ಡೇಟ್ ಆಗದ ಕಾರಣ ಇಂದು ರಾತ್ರಿ ಬ್ಲ್ಯಾಕ್‌ಲಿಸ್ಟ್ ಆಗಲಿದೆ, ತಕ್ಷಣ ಕೆಳಗಿನ bit.ly ಲಿಂಕ್ ಒತ್ತಿ ಓಟಿಪಿ ನಮೂದಿಸಿ."
+  },
+  {
+    "id": "EVAL-045",
+    "split": "unseen_variation",
+    "language": "ta",
+    "paraphrase_group_id": null,
+    "expected_match": true,
+    "expected_pattern_id": "PAT-035",
+    "expected_category": "Fake Govt Subsidy & Scheme Links",
+    "message": "இன்ஸ்டாகிராம் பயோ லிங்க் மூலம் பதிவு செய்தால் மத்திய அரசின் பெண்கள் நலத் திட்டத்தில் மாதம் ₹12,000 மற்றும் இலவச தையல் இயந்திரம் கிடைக்கும் எனப் பரவுகிறது."
+  },
+  {
+    "id": "EVAL-046",
+    "split": "unseen_variation",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "Online pet breeder promises a free Golden Retriever puppy adoption if you pay Rs 14,500 upfront for an air-conditioned flight crate and vaccination certificate."
+  },
+  {
+    "id": "EVAL-047",
+    "split": "unseen_variation",
+    "language": "hi",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "ईवी फास्ट चार्जिंग स्टेशन की डीलरशिप लेने के लिए आज ही 2.5 लाख रुपये फ्रेंचाइजी बुकिंग शुल्क जमा करें और हर महीने गारंटीड किराया पाएं।"
+  },
+  {
+    "id": "EVAL-048",
+    "split": "unseen_variation",
+    "language": "en",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "Buy limited carbon-credit green NFT bonds on our private Discord server and get guaranteed municipal tax rebates plus 40% yearly yield."
+  },
+  {
+    "id": "EVAL-049",
+    "split": "unseen_variation",
+    "language": "hinglish",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "Pandit ji ke WhatsApp advertisement me bol rahe hain ghar ka dosh hatane ke liye 11,000 rupaye online transfer karo aur energized rudraksha mangwao."
+  },
+  {
+    "id": "EVAL-050",
+    "split": "unseen_variation",
+    "language": "ta",
+    "paraphrase_group_id": null,
+    "expected_match": false,
+    "expected_pattern_id": null,
+    "expected_category": null,
+    "message": "கனடா நாட்டில் உடனடி குடியுரிமை மற்றும் பண்ணை வேலை விசா பெற பாஸ்போர்ட் நகலுடன் ₹60,000 ஏஜென்சி முன்பணம் அனுப்பவும்."
+  },
+  {
+    "id": "EVAL-051",
+    "split": "cross_lingual_paraphrase",
+    "language": "en",
+    "paraphrase_group_id": "GRP-01",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-001",
+    "expected_category": "Digital Arrest Impersonation",
+    "message": "CBI Mumbai Cyber Cell claims my Aadhaar is tied to money laundering and ordered me not to hang up the Skype video call under digital arrest while transferring funds to verify."
+  },
+  {
+    "id": "EVAL-052",
+    "split": "cross_lingual_paraphrase",
+    "language": "hi",
+    "paraphrase_group_id": "GRP-01",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-001",
+    "expected_category": "Digital Arrest Impersonation",
+    "message": "मुंबई क्राइम ब्रांच और सीबीआई वाले बोल रहे हैं कि मेरा आधार मनी लॉन्ड्रिंग में जुड़ा है, उन्होंने स्काइप वीडियो कॉल पर डिजिटल अरेस्ट रखकर वेरिफिकेशन के लिए पैसे भेजने को कहा।"
+  },
+  {
+    "id": "EVAL-053",
+    "split": "cross_lingual_paraphrase",
+    "language": "hinglish",
+    "paraphrase_group_id": "GRP-01",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-001",
+    "expected_category": "Digital Arrest Impersonation",
+    "message": "CBI Mumbai Crime Branch wale video call pe bol rahe hain mere Aadhaar pe money laundering case hai, Skype call cut mat karo digital arrest hai aur RBI verification ke liye paise bhejo."
+  },
+  {
+    "id": "EVAL-054",
+    "split": "cross_lingual_paraphrase",
+    "language": "kn",
+    "paraphrase_group_id": "GRP-01",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-001",
+    "expected_category": "Digital Arrest Impersonation",
+    "message": "ಮುಂಬೈ ಕ್ರೈಂ ಬ್ರಾಂಚ್ ಸಿಬಿಐ ಅಧಿಕಾರಿ ಎಂದು ಹೇಳಿ ನನ್ನ ಆಧಾರ್ ಹಣ ವರ್ಗಾವಣೆ ಕೇಸ್‌ನಲ್ಲಿ ಸಿಕ್ಕಿದೆ ಎಂದಿದ್ದಾರೆ; ಸ್ಕೈಪ್ ವೀಡಿಯೊ ಕಾಲ್‌ನಲ್ಲಿ ಡಿಜಿಟಲ್ ಅರೆಸ್ಟ್ ಮಾಡಿ ಹಣ ಕಳುಹಿಸಲು ಒತ್ತಾಯಿಸುತ್ತಿದ್ದಾರೆ."
+  },
+  {
+    "id": "EVAL-055",
+    "split": "cross_lingual_paraphrase",
+    "language": "ta",
+    "paraphrase_group_id": "GRP-01",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-001",
+    "expected_category": "Digital Arrest Impersonation",
+    "message": "மும்பை சிபிஐ சைபர் பிரிவு எனக் கூறி என் ஆதார் பணமோசடி வழக்கில் சிக்கியுள்ளதாக மிரட்டுகிறார்கள்; ஸ்கைப் வீடியோ காலில் டிஜிட்டல் அரெஸ்ட் செய்து பணம் அனுப்பச் சொல்கிறார்கள்."
+  },
+  {
+    "id": "EVAL-056",
+    "split": "cross_lingual_paraphrase",
+    "language": "en",
+    "paraphrase_group_id": "GRP-02",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-016",
+    "expected_category": "Electricity Disconnection SMS",
+    "message": "Urgent alert: your home electricity will be disconnected tonight at 9:30 PM since last month's power bill was not updated. Call electricity officer 9876501234 immediately."
+  },
+  {
+    "id": "EVAL-057",
+    "split": "cross_lingual_paraphrase",
+    "language": "hi",
+    "paraphrase_group_id": "GRP-02",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-016",
+    "expected_category": "Electricity Disconnection SMS",
+    "message": "चेतावनी: पिछले महीने का बिजली बिल अपडेट न होने से आज रात 9:30 बजे आपकी बिजली काट दी जाएगी। तुरंत बिजली अधिकारी 9876501234 पर संपर्क करें।"
+  },
+  {
+    "id": "EVAL-058",
+    "split": "cross_lingual_paraphrase",
+    "language": "hinglish",
+    "paraphrase_group_id": "GRP-02",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-016",
+    "expected_category": "Electricity Disconnection SMS",
+    "message": "Urgent bijli alert: aapka pichle mahine ka electricity bill update nahi hua, aaj raat 9:30 baje power cut ho jayega. Turant bijli officer 9876501234 ko call karein."
+  },
+  {
+    "id": "EVAL-059",
+    "split": "cross_lingual_paraphrase",
+    "language": "kn",
+    "paraphrase_group_id": "GRP-02",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-016",
+    "expected_category": "Electricity Disconnection SMS",
+    "message": "ತುರ್ತು ಸೂಚನೆ: ಕಳೆದ ತಿಂಗಳ ವಿದ್ಯುತ್ ಬಿಲ್ ಅಪ್‌ಡೇಟ್ ಆಗದ ಕಾರಣ ಇಂದು ರಾತ್ರಿ 9:30ಕ್ಕೆ ನಿಮ್ಮ ಮನೆಯ ಕರೆಂಟ್ ಕಟ್ ಆಗಲಿದೆ. ತಕ್ಷಣ ವಿದ್ಯುತ್ ಅಧಿಕಾರಿ 9876501234ಗೆ ಕರೆ ಮಾಡಿ."
+  },
+  {
+    "id": "EVAL-060",
+    "split": "cross_lingual_paraphrase",
+    "language": "ta",
+    "paraphrase_group_id": "GRP-02",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-016",
+    "expected_category": "Electricity Disconnection SMS",
+    "message": "அவசர தகவல்: கடந்த மாத மின் கட்டணம் புதுப்பிக்கப்படாததால் இன்று இரவு 9:30 மணிக்கு உங்கள் மின்சாரம் துண்டிக்கப்படும். உடனே மின்வாரிய அதிகாரி 9876501234-ஐ அழைக்கவும்."
+  },
+  {
+    "id": "EVAL-061",
+    "split": "cross_lingual_paraphrase",
+    "language": "en",
+    "paraphrase_group_id": "GRP-03",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-019",
+    "expected_category": "Bank KYC & OTP Freeze",
+    "message": "SBI YONO alert: your bank account will be blocked tonight due to expired PAN KYC. Click bit.ly/sbi-pan-kyc now to enter netbanking password and OTP."
+  },
+  {
+    "id": "EVAL-062",
+    "split": "cross_lingual_paraphrase",
+    "language": "hi",
+    "paraphrase_group_id": "GRP-03",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-019",
+    "expected_category": "Bank KYC & OTP Freeze",
+    "message": "एसबीआई योनो चेतावनी: पैन केवाईसी समाप्त होने के कारण आज रात आपका बैंक खाता बंद हो जाएगा। तुरंत bit.ly/sbi-pan-kyc पर जाकर पासवर्ड और ओटीपी अपडेट करें।"
+  },
+  {
+    "id": "EVAL-063",
+    "split": "cross_lingual_paraphrase",
+    "language": "hinglish",
+    "paraphrase_group_id": "GRP-03",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-019",
+    "expected_category": "Bank KYC & OTP Freeze",
+    "message": "SBI YONO SMS aaya hai ki PAN KYC expire hone se aaj raat account freeze ho jayega. Jaldi bit.ly/sbi-pan-kyc link open karke password aur OTP daalo."
+  },
+  {
+    "id": "EVAL-064",
+    "split": "cross_lingual_paraphrase",
+    "language": "kn",
+    "paraphrase_group_id": "GRP-03",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-019",
+    "expected_category": "Bank KYC & OTP Freeze",
+    "message": "ಎಸ್‌ಬಿಐ ಯೋನೋ ಎಚ್ಚರಿಕೆ: ಪ್ಯಾನ್ ಕೆವೈಸಿ ಅವಧಿ ಮುಗಿದಿರುವುದರಿಂದ ಇಂದು ರಾತ್ರಿ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆ ಬ್ಲಾಕ್ ಆಗಲಿದೆ. ತಕ್ಷಣ bit.ly/sbi-pan-kyc ಲಿಂಕ್‌ನಲ್ಲಿ ಪಾಸ್‌ವರ್ಡ್ ಮತ್ತು ಓಟಿಪಿ ನಮೂದಿಸಿ."
+  },
+  {
+    "id": "EVAL-065",
+    "split": "cross_lingual_paraphrase",
+    "language": "ta",
+    "paraphrase_group_id": "GRP-03",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-019",
+    "expected_category": "Bank KYC & OTP Freeze",
+    "message": "SBI YONO எச்சரிக்கை: PAN KYC காலாவதியானதால் இன்று இரவு உங்கள் வங்கி கணக்கு முடக்கப்படும். உடனே bit.ly/sbi-pan-kyc லிங்கில் கடவுச்சொல் மற்றும் OTP-ஐப் புதுப்பிக்கவும்."
+  },
+  {
+    "id": "EVAL-066",
+    "split": "cross_lingual_paraphrase",
+    "language": "en",
+    "paraphrase_group_id": "GRP-04",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-026",
+    "expected_category": "UPI Collect & QR Fraud",
+    "message": "OLX buyer posing as an Army officer agreed to buy my sofa immediately and sent a UPI QR code saying scan and enter my UPI PIN to receive Rs 15,000 advance."
+  },
+  {
+    "id": "EVAL-067",
+    "split": "cross_lingual_paraphrase",
+    "language": "hi",
+    "paraphrase_group_id": "GRP-04",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-026",
+    "expected_category": "UPI Collect & QR Fraud",
+    "message": "ओएलएक्स पर खुद को आर्मी ऑफिसर बताने वाले खरीदार ने सोफा खरीदने के लिए यूपीआई क्यूआर कोड भेजा है और कहा कि 15,000 रुपये एडवांस पाने के लिए स्कैन करके यूपीआई पिन डालें।"
+  },
+  {
+    "id": "EVAL-068",
+    "split": "cross_lingual_paraphrase",
+    "language": "hinglish",
+    "paraphrase_group_id": "GRP-04",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-026",
+    "expected_category": "UPI Collect & QR Fraud",
+    "message": "OLX pe ek Army officer buyer bina bargaining ke sofa kharid raha hai aur bol raha hai 15,000 advance receive karne ke liye yeh UPI QR scan karke apna UPI PIN daalo."
+  },
+  {
+    "id": "EVAL-069",
+    "split": "cross_lingual_paraphrase",
+    "language": "kn",
+    "paraphrase_group_id": "GRP-04",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-026",
+    "expected_category": "UPI Collect & QR Fraud",
+    "message": "OLX ನಲ್ಲಿ ಆರ್ಮಿ ಅಧಿಕಾರಿ ಎಂದು ಹೇಳುವ ಖರೀದಿದಾರ ಸೋಫಾ ಕೊಳ್ಳಲು ಒಪ್ಪಿ ₹15,000 ಮುಂಗಡ ಹಣ ಪಡೆಯಲು ಯುಪಿಐ ಕ್ಯೂಆರ್ ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ ಯುಪಿಐ ಪಿನ್ ಹಾಕಲು ಹೇಳುತ್ತಿದ್ದಾರೆ."
+  },
+  {
+    "id": "EVAL-070",
+    "split": "cross_lingual_paraphrase",
+    "language": "ta",
+    "paraphrase_group_id": "GRP-04",
+    "expected_match": true,
+    "expected_pattern_id": "PAT-026",
+    "expected_category": "UPI Collect & QR Fraud",
+    "message": "OLX-ல் ராணுவ அதிகாரி எனக் கூறும் வாங்குபவர் சோபா வாங்க ₹15,000 அட்வான்ஸ் பெற நான் அனுப்பிய UPI QR கோடை ஸ்கேன் செய்து UPI PIN உள்ளிடச் சொல்கிறார்."
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "kill-ai-slop": {
+      "commit": "f6e2ae32b30443ec7bd0da4da971ee18d8f8ffcb",
+      "computedHash": "ce756db3f65e106c76bc690a4442422f0bc2858ad3b7a1539610e7629dc11ed3",
+      "skillPath": "skill/SKILL.md",
+      "source": "yetone/kill-ai-slop",
+      "sourceType": "github"
+    },
+    "recharts": {
+      "commit": "2737eadc3b88390775e71b4e0e4c5e1571607409",
+      "computedHash": "a2c9d5fd941c2fb7596dd1b2ad1e9eb000b2a2efdc57539990ad56ba580550a6",
+      "skillPath": "skills/recharts/SKILL.md",
+      "source": "andy-spike/skills",
+      "sourceType": "github"
+    },
+    "shadcn": {
+      "commit": "a934a52d241f9c6648a153680ea52bd13eb924a1",
+      "computedHash": "837ecde5b9364a0fd9b8c422c00476e7b3e962d94d6380d6a203d5b6913463ed",
+      "skillPath": "skills/shadcn/SKILL.md",
+      "source": "shadcn-ui/ui",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

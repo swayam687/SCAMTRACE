@@ -1,0 +1,801 @@
+[
+  {
+    "id": "PAT-001",
+    "title": "Digital Arrest via Fake CBI / Mumbai Crime Branch Skype Video Call",
+    "category": "Digital Arrest Impersonation",
+    "reference_passage": "Impersonators posing as CBI, Mumbai Crime Branch, or Cyber Cell officers claim your Aadhaar or bank account is linked to money laundering or human trafficking, isolate you under 'digital arrest' on a Skype or WhatsApp video call, and demand money transfers to an 'RBI verification account' to prove innocence. सीबीआई या पुलिस अधिकारी बनकर वीडियो कॉल पर डिजिटल अरेस्ट की धमकी देकर वेरिफिकेशन के नाम पर पैसे ट्रांसफर करवाना।",
+    "source_id": "i4c_cybercrime",
+    "source_name": "Indian Cyber Crime Coordination Centre (I4C) / Cyber Dost (MHA)",
+    "publication_date": "2025-10-15",
+    "source_url": "https://cybercrime.gov.in/",
+    "key_indicators": [
+      "Threat of immediate 'digital arrest' over Skype, Zoom, or WhatsApp video call",
+      "Fake police station background with uniformed impersonators",
+      "Demand to keep camera on continuously and stay silent to family",
+      "Request to transfer savings to an 'RBI/Court verification account'"
+    ],
+    "safety_steps": [
+      "Disconnect the video or phone call immediately; Indian police never arrest or interrogate citizens via Skype or WhatsApp.",
+      "Do not transfer money to prove innocence or clear your Aadhaar/bank account.",
+      "If you suffered any financial loss, call 1930 immediately or report at cybercrime.gov.in.",
+      "Report the suspicious fraud call or WhatsApp number on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-002",
+    "title": "Forged Supreme Court / Enforcement Directorate (ED) Arrest Warrant PDF",
+    "category": "Digital Arrest Impersonation",
+    "reference_passage": "Scammers send a forged PDF arrest warrant or notice on WhatsApp bearing the Ashoka emblem, Supreme Court, or Enforcement Directorate (ED) seal, threatening immediate seizure of assets unless a refundable security deposit is wired immediately. व्हाट्सएप पर सुप्रीम कोर्ट या ईडी का नकली गिरफ्तारी वारंट पीडीएफ भेजकर सिक्योरिटी डिपॉजिट मांगना।",
+    "source_id": "pib_fact_check",
+    "source_name": "Press Information Bureau (PIB) Fact Check",
+    "publication_date": "2025-11-22",
+    "source_url": "https://pib.gov.in/",
+    "key_indicators": [
+      "Arrest warrant or summons PDF sent via WhatsApp from an unknown mobile number",
+      "Misused Ashoka emblem, Supreme Court, or CBI/ED letterhead demanding urgent settlement",
+      "Claim that paying a 'security deposit' pauses an FIR or non-bailable warrant"
+    ],
+    "safety_steps": [
+      "Do not trust or pay any demand in a WhatsApp PDF warrant; verify genuine court cases only on official eCourts portals.",
+      "Never share Aadhaar, PAN, or bank balances with unverified callers.",
+      "For any financial loss, call 1930 immediately or file a complaint at cybercrime.gov.in.",
+      "Report the suspicious WhatsApp number and forged notice via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-003",
+    "title": "Automated Police IVR 'FIR Registered Against Mobile Number' Robocall",
+    "category": "Digital Arrest Impersonation",
+    "reference_passage": "An automated IVR robocall claims to be from Delhi Police Cyber Cell or Crime Branch, warning that an FIR is registered against your mobile number for illegal messages and instructing you to press 9 to speak to an officer. दिल्ली पुलिस साइबर सेल के नाम से ऑटोमेटेड आईवीआर कॉल कर नंबर पर एफआईआर दर्ज होने का डर दिखाना और 9 दबाने को कहना।",
+    "source_id": "sanchar_saathi_chakshu",
+    "source_name": "Department of Telecommunications (DoT) — Sanchar Saathi Chakshu",
+    "publication_date": "2025-12-04",
+    "source_url": "https://sancharsaathi.gov.in/",
+    "key_indicators": [
+      "Pre-recorded IVR voice claiming criminal FIR against your SIM number",
+      "Prompt asking you to 'Press 9' or 'Press 1' to connect to an inspector",
+      "Rapid escalation to intimidation and demand for video interrogation"
+    ],
+    "safety_steps": [
+      "Hang up immediately without pressing any keypad number.",
+      "Do not disclose personal identity or banking details over unexpected IVR transfers.",
+      "Report any financial loss immediately on helpline 1930 or at cybercrime.gov.in.",
+      "Report the suspicious robocall number via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-004",
+    "title": "Fake Narcotics Control Bureau (NCB) Video Interrogation & Asset Freeze",
+    "category": "Digital Arrest Impersonation",
+    "reference_passage": "Fraudsters impersonating Narcotics Control Bureau (NCB) or ATS officers accuse the victim of financing banned substances through a mule bank account, warning that all family accounts will be frozen unless funds are routed to a 'government escrow'. एनसीबी अधिकारी बनकर म्यूल बैंक खाते में ड्रग्स लेनदेन का आरोप लगाकर पैसे सरकारी खाते में भेजने का दबाव बनाना।",
+    "source_id": "i4c_cybercrime",
+    "source_name": "Indian Cyber Crime Coordination Centre (I4C) / Cyber Dost (MHA)",
+    "publication_date": "2026-01-19",
+    "source_url": "https://cybercrime.gov.in/",
+    "key_indicators": [
+      "Allegation of narcotics or terror financing linked to your PAN or Aadhaar",
+      "Forbidding you from consulting a lawyer or speaking to family ('confidential national security case')",
+      "Instruction to liquidate FDs or transfer funds to a 'safe escrow account'"
+    ],
+    "safety_steps": [
+      "End the call immediately and alert a family member or visit your local police station.",
+      "Never liquidate savings or transfer funds to any 'escrow' account given on a call.",
+      "If money was transferred, call 1930 right away and submit a report on cybercrime.gov.in.",
+      "Log the fraudster's phone number and communication on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-005",
+    "title": "Telegram Prepaid Task & YouTube Like / Hotel Review Fraud",
+    "category": "Fake Job & Task Rackets",
+    "reference_passage": "Part-time work-from-home offers on WhatsApp or Telegram promise Rs 2,500 to Rs 5,000 daily for liking YouTube videos or rating hotels on Google Maps, initially paying Rs 150–300 before trapping victims into 'prepaid merchant tasks' requiring larger UPI deposits. घर बैठे यूट्यूब वीडियो लाइक करने और होटल रिव्यू पर कमाई का झांसा देकर टेलीग्राम प्रीपेड टास्क में पैसे फंसाना।",
+    "source_id": "i4c_cybercrime",
+    "source_name": "Indian Cyber Crime Coordination Centre (I4C) / Cyber Dost (MHA)",
+    "publication_date": "2025-09-12",
+    "source_url": "https://cybercrime.gov.in/",
+    "key_indicators": [
+      "Unsolicited WhatsApp message offering high daily pay for simple likes or reviews",
+      "Small initial payouts (Rs 150–300) to earn trust before shifting to Telegram",
+      "Requirement to deposit money for 'prepaid tasks' to unlock frozen commission"
+    ],
+    "safety_steps": [
+      "Stop immediately and never deposit money to unlock task earnings or commissions.",
+      "Exit the Telegram group and block the recruiters.",
+      "For financial loss, dial 1930 immediately and report all UPI IDs/accounts on cybercrime.gov.in.",
+      "Report the suspicious recruitment messages via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-006",
+    "title": "Fake Amazon / Flipkart Order-Grabbing Crypto/USDT Wallet App",
+    "category": "Fake Job & Task Rackets",
+    "reference_passage": "A fraudulent e-commerce 'order grabbing' portal promises 6%–10% daily returns for clicking simulated Amazon or Flipkart seller orders after recharging a wallet via UPI or USDT crypto, locking withdrawals behind endless 'credit score' top-ups. अमेज़न या फ्लिपकार्ट ऑर्डर ग्रैबिंग ऐप में वॉलेट रिचार्ज कर रोज 8% मुनाफा देने का फर्जी टास्क घोटाला।",
+    "source_id": "rbi_beaware",
+    "source_name": "Reserve Bank of India — BE(A)WARE & RBI Sachet",
+    "publication_date": "2025-11-08",
+    "source_url": "https://sachet.rbi.org.in/",
+    "key_indicators": [
+      "Side-loaded APK or unknown web app mimicking Amazon/Flipkart merchant dashboards",
+      "Unrealistic guaranteed daily returns (5%–10% per day) on wallet recharges",
+      "Withdrawal blocked due to 'low credit score' or 'tax fee' requiring extra deposits"
+    ],
+    "safety_steps": [
+      "Do not recharge wallets or send UPI/USDT payments to unknown order-grabbing portals.",
+      "Ignore fake dashboard profit balances designed to lure bigger deposits.",
+      "Report financial loss immediately on helpline 1930 or at cybercrime.gov.in.",
+      "Report suspicious links and numbers on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-007",
+    "title": "Fake IndiGo / Tata / Airport Ground-Staff Offer Letter & Registration Fee",
+    "category": "Fake Job & Task Rackets",
+    "reference_passage": "Scammers send forged appointment letters impersonating IndiGo Airlines, Air India, or Tata Motors without conducting an interview, demanding Rs 2,500–5,500 as refundable uniform, training, or registration fees. बिना इंटरव्यू इंडिगो एयरलाइंस या टाटा मोटर्स में नौकरी का नकली ऑफर लेटर भेजकर यूनिफॉर्म और रजिस्ट्रेशन फीस मांगना।",
+    "source_id": "i4c_cybercrime",
+    "source_name": "Indian Cyber Crime Coordination Centre (I4C) / Cyber Dost (MHA)",
+    "publication_date": "2025-10-28",
+    "source_url": "https://cybercrime.gov.in/",
+    "key_indicators": [
+      "Direct job selection email or WhatsApp PDF without a legitimate interview",
+      "Free Gmail/Outlook sender address impersonating a major airline or conglomerate",
+      "Demand for upfront registration, uniform, gate-pass, or document verification fee"
+    ],
+    "safety_steps": [
+      "Never pay registration, uniform, or security fees for any job offer.",
+      "Verify openings only on the company's official career portal.",
+      "If you lost money, call 1930 immediately or report on cybercrime.gov.in.",
+      "Report the suspicious recruiter contact via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-008",
+    "title": "Fake 'No-Exam' Indian Railways / Post Office Recruitment PDF",
+    "category": "Fake Job & Task Rackets",
+    "reference_passage": "A viral WhatsApp PDF advertises thousands of direct 'Indian Railways Ticket Collector / Helper' or India Post GDS vacancies with no written exam, collecting Rs 750–1,500 application and medical fees through private UPI links. बिना परीक्षा भारतीय रेलवे या डाक विभाग में सीधी भर्ती का नकली विज्ञापन दिखाकर आवेदन शुल्क वसूलना।",
+    "source_id": "pib_fact_check",
+    "source_name": "Press Information Bureau (PIB) Fact Check",
+    "publication_date": "2026-01-07",
+    "source_url": "https://pib.gov.in/",
+    "key_indicators": [
+      "Claims of central government / railway jobs without RRB/SSC/official exam process",
+      "Non-government domain (.com, .in, .xyz) or personal UPI ID collecting exam fees",
+      "Forged government seal on a circulated WhatsApp image or PDF"
+    ],
+    "safety_steps": [
+      "Apply for railway or government posts only via official RRB, SSC, or .gov.in portals.",
+      "Do not pay application or medical fees to private UPI IDs.",
+      "In case of financial fraud, immediately call 1930 or report at cybercrime.gov.in.",
+      "Report the suspicious job forward on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-009",
+    "title": "Work-From-Home Data Entry & Captcha Typing ID Activation Scam",
+    "category": "Fake Job & Task Rackets",
+    "reference_passage": "Social media reels and job portals lure students and homemakers with Rs 35,000 monthly home-based data entry or captcha-typing work, demanding Rs 1,999 for 'portal ID activation' or threatening legal breach-of-contract notices if targets are missed. घर बैठे डेटा एंट्री या कैप्चा टाइपिंग काम के नाम पर आईडी एक्टिवेशन फीस लेना और नकली कानूनी नोटिस से डराना।",
+    "source_id": "boom_factcheck",
+    "source_name": "BOOM FactCheck (IFCN Signatory)",
+    "publication_date": "2025-08-30",
+    "source_url": "https://www.boomlive.in/fact-check",
+    "key_indicators": [
+      "Upfront 'ID activation' or 'agreement stamp fee' before starting WFH typing work",
+      "Intimidating WhatsApp 'advocate notice' threatening police action for incomplete accuracy",
+      "Demand for Aadhaar selfie and e-signed blank agreement"
+    ],
+    "safety_steps": [
+      "Never pay ID activation fees or fear fake 'advocate breach notices' sent over WhatsApp.",
+      "Do not share Aadhaar selfies with unverified remote-job recruiters.",
+      "For financial loss, call 1930 or lodge a complaint at cybercrime.gov.in.",
+      "Report the suspicious caller or WhatsApp handle on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-010",
+    "title": "WhatsApp Web 'Rent Your Account' Linked-Device QR Code Racket",
+    "category": "WhatsApp Web Account Renting",
+    "reference_passage": "Scammers offer Rs 500–1,500 daily passive income if you link your WhatsApp account via 'Link a Device' QR code to their marketing server, secretly hijacking your WhatsApp to blast fraud links, mule scams, and digital arrest threats under your identity. रोज कमाई के लालच में व्हाट्सएप वेब क्यूआर कोड स्कैन करवाकर आपका व्हाट्सएप अकाउंट किराए पर लेना और उससे ठगी करना।",
+    "source_id": "i4c_cybercrime",
+    "source_name": "Indian Cyber Crime Coordination Centre (I4C) / Cyber Dost (MHA)",
+    "publication_date": "2026-02-02",
+    "source_url": "https://cybercrime.gov.in/",
+    "key_indicators": [
+      "Offer to pay daily rent just for keeping your WhatsApp linked via WhatsApp Web QR code",
+      "Prompt asking you to scan a QR code or enter an 8-character 'Link with phone number' code",
+      "Risk of police tracing criminal fraud messages directly back to your SIM and Aadhaar"
+    ],
+    "safety_steps": [
+      "Never link your WhatsApp account to an unknown browser or third-party 'earning' dashboard.",
+      "Check WhatsApp Settings -> Linked Devices immediately and log out of any unfamiliar sessions.",
+      "If money was lost or your account was abused, report on 1930 and cybercrime.gov.in.",
+      "Report the suspicious recruiter message on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-011",
+    "title": "Telegram 'WhatsApp Number Leasing' Mule Account Scheme",
+    "category": "WhatsApp Web Account Renting",
+    "reference_passage": "Telegram channels recruit college students to lease their personal WhatsApp accounts or OTPs for 'bulk brand promotions', while cyber syndicates use those hijacked Indian numbers to run loan-app extortion and phishing campaigns. टेलीग्राम पर ब्रांड प्रमोशन के बहाने छात्रों से उनके व्हाट्सएप नंबर या ओटीपी किराए पर लेकर साइबर ठगी में इस्तेमाल करना।",
+    "source_id": "sanchar_saathi_chakshu",
+    "source_name": "Department of Telecommunications (DoT) — Sanchar Saathi Chakshu",
+    "publication_date": "2026-02-11",
+    "source_url": "https://sancharsaathi.gov.in/",
+    "key_indicators": [
+      "Promise of passive weekly payouts for sharing WhatsApp registration OTP or pairing code",
+      "Claims that leased numbers are used only for 'harmless e-commerce ads'",
+      "High legal liability for enabling cyber-fraud mule operations"
+    ],
+    "safety_steps": [
+      "Never share WhatsApp verification OTPs, pairing codes, or rent out your mobile number.",
+      "Enable Two-Step Verification PIN inside WhatsApp Account Settings.",
+      "Report financial fraud or account compromise at 1930 and cybercrime.gov.in.",
+      "Report the suspicious leasing channels and numbers on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-012",
+    "title": "Fake Affiliate Marketing Partner WhatsApp Web Pairing Scam",
+    "category": "WhatsApp Web Account Renting",
+    "reference_passage": "Fraudsters posing as digital marketing agencies ask candidates to connect their WhatsApp via 'Link with phone number' pairing code to automate affiliate product sharing, then lock out or spam all contacts with emergency loan/UPI fraud requests. डिजिटल मार्केटिंग पार्टनर बनकर व्हाट्सएप लिंक कोड लेकर आपके सभी कॉन्टैक्ट्स से पैसों की ठगी करना।",
+    "source_id": "i4c_cybercrime",
+    "source_name": "Indian Cyber Crime Coordination Centre (I4C) / Cyber Dost (MHA)",
+    "publication_date": "2026-01-25",
+    "source_url": "https://cybercrime.gov.in/",
+    "key_indicators": [
+      "Request for your 8-character WhatsApp 'Link with phone number' code for 'affiliate automation'",
+      "Sudden unauthorized messages sent from your number asking friends for urgent UPI loans",
+      "Unrecognized Windows/Linux sessions in WhatsApp Linked Devices"
+    ],
+    "safety_steps": [
+      "Disconnect all unknown linked devices in WhatsApp immediately and alert your contacts.",
+      "Never enter a WhatsApp pairing code sent by an employer or marketing recruiter.",
+      "For any financial loss by you or your contacts, call 1930 or report at cybercrime.gov.in.",
+      "Report the suspicious recruiter contact via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-013",
+    "title": "Matrimonial App NRI Match Pushing Fake Crypto / Forex Trading App",
+    "category": "Matrimonial & Romance Investment Fraud",
+    "reference_passage": "A scammer posing as a wealthy NRI doctor or engineer on matrimonial or dating apps builds emotional trust over weeks, then persuades the victim to invest savings into a fake gold, forex, or crypto trading app controlled by the fraud syndicate. मैट्रिमोनियल ऐप पर एनआरआई रिश्ता बनकर भरोसा जीतना और फिर नकली क्रिप्टो या फॉरेक्स ट्रेडिंग ऐप में पैसे लगवाना।",
+    "source_id": "i4c_cybercrime",
+    "source_name": "Indian Cyber Crime Coordination Centre (I4C) / Cyber Dost (MHA)",
+    "publication_date": "2025-12-18",
+    "source_url": "https://cybercrime.gov.in/",
+    "key_indicators": [
+      "Matrimonial or dating match rapidly moving conversation to WhatsApp and boasting about insider trading profits",
+      "Push to download an unlisted trading APK or register on a lookalike forex/crypto domain",
+      "Initial small profit withdrawal allowed, followed by frozen funds demanding '30% tax' to withdraw"
+    ],
+    "safety_steps": [
+      "Never invest money on unverified trading apps or websites recommended by online matches.",
+      "Verify investment platforms only via SEBI-registered intermediaries.",
+      "If you suffered financial loss, call 1930 immediately and report on cybercrime.gov.in.",
+      "Report the suspicious profile numbers and links on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-014",
+    "title": "Overseas Matrimonial Match 'Customs Gift Clearance Fee' Fraud",
+    "category": "Matrimonial & Romance Investment Fraud",
+    "reference_passage": "An online suitor claiming to be based in the UK or US says they sent luxury gifts, iPhone, or foreign currency to India as a wedding token, followed by a fake Delhi/Mumbai airport customs call demanding Rs 45,000 clearance and anti-money-laundering fees. विदेशी रिश्ते के नाम पर महंगे गिफ्ट भेजने का झांसा देकर नकली कस्टम अधिकारी से क्लियरेंस फीस मांगना।",
+    "source_id": "rbi_beaware",
+    "source_name": "Reserve Bank of India — BE(A)WARE & RBI Sachet",
+    "publication_date": "2025-09-29",
+    "source_url": "https://sachet.rbi.org.in/",
+    "key_indicators": [
+      "Online suitor claiming to dispatch unsolicited cash, gold, or luxury electronics from abroad",
+      "Follow-up call from a 'customs agent' asking UPI/NEFT transfer to a personal Indian bank account",
+      "Successive demands for 'yellow certificate', 'RBI clearance', or 'penalty charges'"
+    ],
+    "safety_steps": [
+      "Do not pay customs or RBI clearance fees to personal accounts for gifts promised by online contacts.",
+      "Cut off communication and block both the match and the fake customs caller.",
+      "Report any financial loss immediately on helpline 1930 or at cybercrime.gov.in.",
+      "Report the suspicious phone numbers via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-015",
+    "title": "Pig-Butchering Commodity / Gold MT5 Trading Trap via Social Media",
+    "category": "Matrimonial & Romance Investment Fraud",
+    "reference_passage": "Strangers who initiate friendly or romantic chats via Instagram, LinkedIn, or matrimonial platforms introduce a 'guaranteed institutional gold/MT5 trading mentor', coaching the victim to take personal loans to top up a fabricated trading wallet. सोशल मीडिया या मैट्रिमोनियल चैट के जरिए नकली गोल्ड/एमटी5 ट्रेडिंग में लोन लेकर पैसे लगवाने वाला पिग-बुचरिंग घोटाला।",
+    "source_id": "rbi_beaware",
+    "source_name": "Reserve Bank of India — BE(A)WARE & RBI Sachet",
+    "publication_date": "2026-01-30",
+    "source_url": "https://sachet.rbi.org.in/",
+    "key_indicators": [
+      "Romantic or mentor-like grooming combined with screenshots of effortless daily trading wins",
+      "Encouragement to borrow personal loans or pledge gold to catch a 'VIP market signal'",
+      "Customer support demanding extra margin deposits before releasing withdrawals"
+    ],
+    "safety_steps": [
+      "Never take loans or transfer funds to private bank/UPI accounts for offshore MT5 or crypto pools.",
+      "Never pay 'withdrawal tax' or 'unlocking fee' into a trading app.",
+      "Call 1930 immediately for any financial loss and file a complaint at cybercrime.gov.in.",
+      "Report suspicious WhatsApp/phone handles on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-016",
+    "title": "Fake 'Electricity Power Disconnected Tonight at 9:30 PM' SMS",
+    "category": "Electricity Disconnection SMS",
+    "reference_passage": "An SMS warns that your electricity connection will be disconnected tonight at 9:30 PM because last month's bill was not updated, urging you to call an electricity officer's personal mobile number immediately. पिछले महीने का बिजली बिल अपडेट न होने से आज रात 9:30 बजे बिजली काटने की धमकी वाला फर्जी एसएमएस।",
+    "source_id": "i4c_cybercrime",
+    "source_name": "Indian Cyber Crime Coordination Centre (I4C) / Cyber Dost (MHA)",
+    "publication_date": "2025-10-03",
+    "source_url": "https://cybercrime.gov.in/",
+    "key_indicators": [
+      "Urgent threat of power cut tonight at 9:30 PM or 10:30 PM",
+      "Personal 10-digit mobile number listed as 'electricity officer'",
+      "Caller instructs you to install AnyDesk, TeamViewer, or QuickSupport to 'update bill'"
+    ],
+    "safety_steps": [
+      "Do not call the mobile number in the SMS or install any screen-sharing app.",
+      "Verify your bill status directly in your official DISCOM app (BESCOM, MSEDCL, UPPCL, TNEB, CESC).",
+      "If money was debited, call 1930 immediately and report at cybercrime.gov.in.",
+      "Report the suspicious sender number via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-017",
+    "title": "Fake Smart Electricity Meter Rs 12 Sync & APK Malware Scam",
+    "category": "Electricity Disconnection SMS",
+    "reference_passage": "Fraudsters impersonating utility staff claim your smart electricity meter failed to sync and send a malicious '.apk' file or payment link asking for a Rs 10–12 verification charge to steal screen/OTP access. स्मार्ट बिजली मीटर सिंक के नाम पर 12 रुपये शुल्क भरने के लिए फर्जी एपीके फाइल भेजकर खाता खाली करना।",
+    "source_id": "rbi_beaware",
+    "source_name": "Reserve Bank of India — BE(A)WARE & RBI Sachet",
+    "publication_date": "2025-12-12",
+    "source_url": "https://sachet.rbi.org.in/",
+    "key_indicators": [
+      "Claim that smart meter sync or prepaid recharge failed for a tiny amount (Rs 10–15)",
+      "Delivery of a '.apk' Android installer over WhatsApp or SMS",
+      "Capture of netbanking credentials and silent SMS OTP forwarding"
+    ],
+    "safety_steps": [
+      "Never install '.apk' files received on WhatsApp or pay small 'verification fees' on unknown links.",
+      "If an APK was installed, switch off internet/Wi-Fi, uninstall it, and change banking passwords.",
+      "Call 1930 immediately for any unauthorized debit and report on cybercrime.gov.in.",
+      "Report the suspicious link and phone number on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-018",
+    "title": "Forged State Electricity Board Disconnection PDF Asking Personal UPI",
+    "category": "Electricity Disconnection SMS",
+    "reference_passage": "A WhatsApp message attaches a forged disconnection notice PDF bearing BESCOM, MSEDCL, or Tata Power logos and demands instant payment to a personal UPI ID to stop meter removal. राज्य बिजली बोर्ड के लोगो वाला नकली नोटिस पीडीएफ भेजकर निजी यूपीआई आईडी पर तुरंत भुगतान मांगना।",
+    "source_id": "pib_fact_check",
+    "source_name": "Press Information Bureau (PIB) Fact Check",
+    "publication_date": "2026-01-14",
+    "source_url": "https://pib.gov.in/",
+    "key_indicators": [
+      "PDF notice sent from an unofficial WhatsApp number lacking consumer billing history",
+      "Payment requested to an individual's UPI handle rather than verified BBPS/DISCOM merchant",
+      "High-pressure countdown demanding payment within 30 minutes"
+    ],
+    "safety_steps": [
+      "Never pay electricity bills to a personal UPI ID or phone number.",
+      "Check your consumer number independently on your official utility website.",
+      "In case of financial loss, dial 1930 immediately and report at cybercrime.gov.in.",
+      "Report the fraudulent WhatsApp contact on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-019",
+    "title": "Fake SBI YONO / Bank PAN-KYC Expiry Phishing SMS Link",
+    "category": "Bank KYC & OTP Freeze",
+    "reference_passage": "An SMS claims your SBI YONO, HDFC, or ICICI account will be frozen today because PAN/KYC is pending and urges you to click a shortened bit.ly or ngrok phishing link to submit login credentials and OTP. पैन/केवाईसी अपडेट न होने से एसबीआई योनो या बैंक खाता बंद होने का फिशिंग लिंक एसएमएस।",
+    "source_id": "rbi_beaware",
+    "source_name": "Reserve Bank of India — BE(A)WARE & RBI Sachet",
+    "publication_date": "2025-10-19",
+    "source_url": "https://sachet.rbi.org.in/",
+    "key_indicators": [
+      "Threat of immediate netbanking/YONO suspension unless KYC is updated via link",
+      "Shortened URL (bit.ly, tinyurl) or non-bank lookalike domain",
+      "Webpage requesting ATM PIN, profile password, and OTP"
+    ],
+    "safety_steps": [
+      "Never click shortened KYC links or enter banking credentials on third-party pages.",
+      "Open your official bank app directly or visit your branch to verify KYC status.",
+      "If credentials or OTP were entered, alert your bank, call 1930, and report on cybercrime.gov.in.",
+      "Report the phishing SMS and link via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-020",
+    "title": "Malicious 'Bank_KYC_Update.apk' WhatsApp Malware Scam",
+    "category": "Bank KYC & OTP Freeze",
+    "reference_passage": "Fraudsters impersonating bank support send a 'KYC_Update.apk' or 'Reward_Claim.apk' file on WhatsApp, tricking customers into granting SMS permissions so the malware silently forwards banking OTPs. व्हाट्सएप पर बैंक केवाईसी या रिवॉर्ड अपडेट के नाम पर '.apk' मैलवेयर फाइल भेजकर ओटीपी चुराना।",
+    "source_id": "i4c_cybercrime",
+    "source_name": "Indian Cyber Crime Coordination Centre (I4C) / Cyber Dost (MHA)",
+    "publication_date": "2026-01-22",
+    "source_url": "https://cybercrime.gov.in/",
+    "key_indicators": [
+      "Android '.apk' file sent over WhatsApp claiming to be an official bank update",
+      "App requests Accessibility or SMS-read permissions during setup",
+      "Legitimate banks distribute apps strictly through Google Play Store or Apple App Store"
+    ],
+    "safety_steps": [
+      "Delete any '.apk' file sent via WhatsApp without opening or installing it.",
+      "If installed, turn on Airplane Mode immediately, uninstall the app, and reset passwords from a safe device.",
+      "For any unauthorized transaction, call 1930 immediately and file a report at cybercrime.gov.in.",
+      "Report the sender number and malware message on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-021",
+    "title": "Expiring Debit/Credit Card Reward Points CVV & OTP Call",
+    "category": "Bank KYC & OTP Freeze",
+    "reference_passage": "A caller posing as a bank relationship manager claims credit or debit card reward points worth Rs 8,500–12,000 expire tonight and asks for your card number, CVV, and OTP to credit cash directly to your account. बैंक मैनेजर बनकर कार्ड के रिवॉर्ड पॉइंट समाप्त होने का झांसा देकर सीवीवी और ओटीपी पूछना।",
+    "source_id": "rbi_beaware",
+    "source_name": "Reserve Bank of India — BE(A)WARE & RBI Sachet",
+    "publication_date": "2025-11-15",
+    "source_url": "https://sachet.rbi.org.in/",
+    "key_indicators": [
+      "Caller claiming reward points expire within hours unless redeemed immediately",
+      "Request for 16-digit card number, expiry date, CVV, or SMS OTP",
+      "OTP is used only to authorize outgoing debits, never to credit rewards"
+    ],
+    "safety_steps": [
+      "Hang up immediately; never share CVV, card PIN, or OTP with anyone.",
+      "Redeem genuine points solely inside your bank's official mobile app or netbanking portal.",
+      "If you shared card details or suffered loss, block the card, call 1930, and report at cybercrime.gov.in.",
+      "Report the fraud caller number on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-022",
+    "title": "Fake RBI / Income Tax Freeze Notice Demanding Account Verification OTP",
+    "category": "Bank KYC & OTP Freeze",
+    "reference_passage": "Fraudsters claim RBI or Income Tax Department has flagged your bank account for suspicious UPI volume and demand a 're-KYC verification OTP' or remote-access code to prevent permanent freezing. आरबीआई या इनकम टैक्स द्वारा खाता फ्रीज होने की चेतावनी देकर वेरिफिकेशन ओटीपी मांगना।",
+    "source_id": "rbi_beaware",
+    "source_name": "Reserve Bank of India — BE(A)WARE & RBI Sachet",
+    "publication_date": "2026-01-05",
+    "source_url": "https://sachet.rbi.org.in/",
+    "key_indicators": [
+      "Claim that RBI directly contacts individual customers to unfreeze bank accounts",
+      "Urgency to share a 'verification OTP' or install a support tool",
+      "RBI never holds personal retail accounts or calls citizens for KYC OTPs"
+    ],
+    "safety_steps": [
+      "Never share an OTP or banking PIN on any call claiming to be from RBI or Tax authorities.",
+      "Verify account status directly with your bank branch or official banking app.",
+      "For financial loss, dial 1930 immediately or report on cybercrime.gov.in.",
+      "Report the suspicious call/SMS via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-023",
+    "title": "Fake FedEx / Mumbai Customs Drugs Parcel Seizure Call",
+    "category": "Courier & Customs Seizure",
+    "reference_passage": "Callers pretending to be from FedEx, DHL, or Mumbai Customs claim a parcel dispatched from Mumbai to Taiwan in your name containing MDMA drugs, laptops, and fake passports has been seized and route the call to fake police. फेडेक्स या मुंबई कस्टम से बोलने का दावा कर आपके नाम से भेजे गए पार्सल में ड्रग्स पकड़े जाने की धमकी देना।",
+    "source_id": "i4c_cybercrime",
+    "source_name": "Indian Cyber Crime Coordination Centre (I4C) / Cyber Dost (MHA)",
+    "publication_date": "2025-10-20",
+    "source_url": "https://cybercrime.gov.in/",
+    "key_indicators": [
+      "Claim that an international parcel containing drugs/passports was booked under your Aadhaar",
+      "Seamless call transfer from 'courier support' to 'Mumbai Crime Branch / NCB'",
+      "Pressure to stay on video call and pay 'clearance or verification funds'"
+    ],
+    "safety_steps": [
+      "Disconnect the call immediately; legitimate couriers and Customs never transfer calls to police on Skype.",
+      "Track real deliveries strictly on the official courier website.",
+      "If any money was transferred, call 1930 immediately and report on cybercrime.gov.in.",
+      "Report the spoofed courier phone number via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-024",
+    "title": "Fake Airport Customs Duty & Anti-Terror Clearance Fee Scam",
+    "category": "Courier & Customs Seizure",
+    "reference_passage": "Scammers impersonating Delhi or Mumbai Airport Customs officers phone or email victims claiming an incoming international parcel is held for unpaid import duty or anti-money-laundering clearance, requesting urgent UPI/NEFT transfers. एयरपोर्ट कस्टम अधिकारी बनकर पार्सल छुड़ाने के लिए कस्टम ड्यूटी या क्लियरेंस फीस यूपीआई से मांगना।",
+    "source_id": "pib_fact_check",
+    "source_name": "Press Information Bureau (PIB) Fact Check",
+    "publication_date": "2025-12-20",
+    "source_url": "https://pib.gov.in/",
+    "key_indicators": [
+      "Personal bank account or UPI handle provided for paying 'Indian Customs duty'",
+      "Forged customs receipt with mismatched font and unofficial Gmail contact",
+      "Indian Customs collects duties strictly via ICEGATE or authorized courier billing"
+    ],
+    "safety_steps": [
+      "Never transfer customs fees to personal bank accounts or individual UPI handles.",
+      "Verify legitimate international duty notices only on icegate.gov.in or your courier's official portal.",
+      "For financial loss, call 1930 immediately or file a complaint at cybercrime.gov.in.",
+      "Report the suspicious call and WhatsApp contact on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-025",
+    "title": "Fake India Post / BlueDart Rs 25 Redelivery Address-Update Phishing SMS",
+    "category": "Courier & Customs Seizure",
+    "reference_passage": "An SMS impersonating India Post or BlueDart says your package could not be delivered due to an incomplete address and asks you to update details and pay a Rs 25 redelivery fee on a phishing link. इंडिया पोस्ट या ब्लूडार्ट का नकली एसएमएस भेजकर अधूरे पते के नाम पर लिंक से 25 रुपये शुल्क लेना और कार्ड डेटा चुराना।",
+    "source_id": "pib_fact_check",
+    "source_name": "Press Information Bureau (PIB) Fact Check",
+    "publication_date": "2026-01-11",
+    "source_url": "https://pib.gov.in/",
+    "key_indicators": [
+      "SMS from random mobile numbers or unfamiliar domains (.top, .shop, .vip) impersonating India Post",
+      "Tiny Rs 25–50 redelivery charge designed to harvest credit/debit card numbers and OTP",
+      "PIB Fact Check confirms India Post never sends address-update payment links"
+    ],
+    "safety_steps": [
+      "Do not click unfamiliar tracking links or enter card details for small redelivery fees.",
+      "Track consignments directly on indiapost.gov.in.",
+      "If card details were compromised or money lost, block the card, call 1930, and report at cybercrime.gov.in.",
+      "Report the phishing SMS and URL via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-026",
+    "title": "OLX / Quikr 'Army Officer' QR Code Scan-to-Receive UPI Fraud",
+    "category": "UPI Collect & QR Fraud",
+    "reference_passage": "A buyer on OLX or Quikr posing as an Army or CISF officer agrees to buy furniture or a vehicle without bargaining and sends a UPI QR code instructing you to scan and enter your UPI PIN to receive Rs 15,000 advance. ओएलएक्स पर फौजी बनकर सामान खरीदने के बहाने पैसे प्राप्त करने के लिए क्यूआर कोड स्कैन करवाकर यूपीआई पिन डलवाना।",
+    "source_id": "npci_upi_safety",
+    "source_name": "National Payments Corporation of India (NPCI) — UPI Safety",
+    "publication_date": "2025-09-18",
+    "source_url": "https://www.npci.org.in/what-we-do/upi/safety-guidelines",
+    "key_indicators": [
+      "Buyer sends forged Army ID card to build instant trust and avoids inspecting the item",
+      "Insistence that scanning a QR code or entering UPI PIN is required to RECEIVE money",
+      "Entering a UPI PIN always debits your bank account, never credits it"
+    ],
+    "safety_steps": [
+      "Never scan a QR code or enter your UPI PIN to receive money.",
+      "Reject any buyer on classifieds sites who insists on 'verification QR codes'.",
+      "If money was debited, dial 1930 immediately and report at cybercrime.gov.in.",
+      "Report the fraudulent buyer's phone number on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-027",
+    "title": "Fake UPI Cashback / Prize 'Collect Request' Trap",
+    "category": "UPI Collect & QR Fraud",
+    "reference_passage": "Victims receive an unsolicited PhonePe, GPay, or Paytm collect request labeled 'Claim Rs 4,999 Festival Cashback' or 'Scratch Card Reward', which debits their account as soon as they tap Pay and enter their UPI PIN. फोनपे या जीपे पर कैशबैक क्लेम करने के नाम पर कलेक्ट रिक्वेस्ट भेजकर यूपीआई पिन डलवाकर पैसे काटना।",
+    "source_id": "npci_upi_safety",
+    "source_name": "National Payments Corporation of India (NPCI) — UPI Safety",
+    "publication_date": "2025-11-02",
+    "source_url": "https://www.npci.org.in/what-we-do/upi/safety-guidelines",
+    "key_indicators": [
+      "Unexpected UPI collect request displaying a tempting 'Cashback' or 'Reward' remark",
+      "Prompt showing 'Pay' button and asking for your 4- or 6-digit UPI PIN",
+      "Genuine UPI cashback credits automatically without PIN authentication"
+    ],
+    "safety_steps": [
+      "Tap 'Decline' and block/report unknown collect requests in your UPI app.",
+      "Never enter your UPI PIN on an outgoing 'Pay' screen to claim rewards.",
+      "For unauthorized debit, call 1930 immediately and file a complaint on cybercrime.gov.in.",
+      "Report the scammer's contact or message via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-028",
+    "title": "Fake 'Accidental UPI Credit' SMS & Emotional Refund Scam",
+    "category": "UPI Collect & QR Fraud",
+    "reference_passage": "Scammers send a forged text message resembling a bank credit alert for Rs 20,000, then call in panic claiming a medical emergency and begging you to refund Rs 18,000 immediately via UPI before you check your actual bank balance. नकली बैंक क्रेडिट एसएमएस भेजकर गलती से पैसे आने का नाटक कर तुरंत यूपीआई रिफंड मंगवाना।",
+    "source_id": "rbi_beaware",
+    "source_name": "Reserve Bank of India — BE(A)WARE & RBI Sachet",
+    "publication_date": "2025-12-09",
+    "source_url": "https://sachet.rbi.org.in/",
+    "key_indicators": [
+      "Credit alert arrived from a 10-digit personal mobile number instead of an official bank sender ID",
+      "Caller creates emotional urgency ('hospital bill emergency') to prevent balance verification",
+      "Actual bank passbook/UPI transaction history shows zero incoming funds"
+    ],
+    "safety_steps": [
+      "Always open your official bank or UPI app to verify actual balance—never trust SMS alerts alone.",
+      "Even for genuine mistaken transfers, ask the sender to raise a reversal request via their own bank.",
+      "If you lost money, call 1930 immediately and report at cybercrime.gov.in.",
+      "Report the suspicious caller and fake SMS on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-029",
+    "title": "Deceptive UPI AutoPay Mandate & Merchant Refund Scam",
+    "category": "UPI Collect & QR Fraud",
+    "reference_passage": "Fake customer-care agents found via tampered Google search numbers trick victims requesting an e-commerce or airline refund into approving a hidden UPI AutoPay mandate or sharing screen via remote-access apps. नकली कस्टमर केयर नंबर से रिफंड देने के बहाने यूपीआई ऑटो-पे मैंडेट स्वीकृत करवाना।",
+    "source_id": "npci_upi_safety",
+    "source_name": "National Payments Corporation of India (NPCI) — UPI Safety",
+    "publication_date": "2026-02-05",
+    "source_url": "https://www.npci.org.in/what-we-do/upi/safety-guidelines",
+    "key_indicators": [
+      "Customer care number found via Google Maps/search comments rather than official app",
+      "Agent asks you to approve a recurring 'AutoPay mandate' to process a one-time refund",
+      "Request to install screen-sharing software during a refund call"
+    ],
+    "safety_steps": [
+      "Use customer support numbers only from the company's verified mobile app or official website.",
+      "Check and revoke any unfamiliar UPI AutoPay mandates in your UPI app immediately.",
+      "For financial loss, dial 1930 immediately and report at cybercrime.gov.in.",
+      "Report fake helpline numbers via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-030",
+    "title": "Fake TRAI / DoT 'All Mobile Numbers Disconnected in 2 Hours' Robocall",
+    "category": "TRAI SIM Deactivation",
+    "reference_passage": "An automated IVR call impersonating TRAI or the Department of Telecommunications (DoT) warns that all your mobile numbers will be deactivated within 2 hours due to abnormal or illegal usage, urging you to press 9 to speak to customer care. ट्राई या दूरसंचार विभाग के नाम से 2 घंटे में सिम बंद करने की धमकी वाला रोबोकॉल और 9 दबाने का निर्देश।",
+    "source_id": "sanchar_saathi_chakshu",
+    "source_name": "Department of Telecommunications (DoT) — Sanchar Saathi Chakshu",
+    "publication_date": "2025-10-25",
+    "source_url": "https://sancharsaathi.gov.in/",
+    "key_indicators": [
+      "Robocall claiming TRAI/DoT will disconnect your SIM card in 2 hours",
+      "Instruction to press 9 or 1 to avoid immediate deactivation",
+      "TRAI officially confirms it never calls subscribers regarding SIM disconnection"
+    ],
+    "safety_steps": [
+      "Hang up immediately without pressing 9 or sharing Aadhaar/OTP.",
+      "Check SIMs registered on your Aadhaar safely at tafcop.sancharsaathi.gov.in.",
+      "If any financial loss occurred after the call escalated, call 1930 or report at cybercrime.gov.in.",
+      "Report the fraud robocall number on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-031",
+    "title": "SIM eKYC Suspension '*401*' USSD Call-Forwarding Hijack SMS",
+    "category": "TRAI SIM Deactivation",
+    "reference_passage": "An SMS threatens your Jio, Airtel, or Vi SIM eKYC is suspended and asks you to dial a USSD code starting with '*401*' or '*21*' followed by a stranger's number, silently forwarding all calls and voice OTPs to hijack WhatsApp and bank accounts. सिम ई-केवाईसी के नाम पर '*401*' कोड डायल करवाकर कॉल और ओटीपी फॉरवर्ड करना।",
+    "source_id": "sanchar_saathi_chakshu",
+    "source_name": "Department of Telecommunications (DoT) — Sanchar Saathi Chakshu",
+    "publication_date": "2025-11-28",
+    "source_url": "https://sancharsaathi.gov.in/",
+    "key_indicators": [
+      "Message asking you to dial *401*<number>#, *21*<number>#, or **21* codes",
+      "False claim that dialing the USSD string restores suspended telecom KYC",
+      "Hijacking of WhatsApp and banking voice OTPs once forwarding activates"
+    ],
+    "safety_steps": [
+      "Never dial *401*, *21*, or unfamiliar USSD codes sent by callers or SMS.",
+      "If dialed accidentally, immediately dial ##002# to disable all call forwarding.",
+      "If money was stolen, call 1930 immediately and report on cybercrime.gov.in.",
+      "Report the suspicious telecom KYC message via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-032",
+    "title": "Fake 5G SIM Upgrade / eSIM Swap OTP Hijack Scam",
+    "category": "TRAI SIM Deactivation",
+    "reference_passage": "Caller pretending to be telecom support offers a free 4G-to-5G upgrade or threatens eSIM expiry, tricking the victim into sharing the 20-digit SIM serial or activation OTP so the scammer swaps the SIM and takes over banking OTPs. 5G सिम अपग्रेड के नाम पर सिम नंबर और ओटीपी लेकर सिम स्वैप से बैंक खाता खाली करना।",
+    "source_id": "rbi_beaware",
+    "source_name": "Reserve Bank of India — BE(A)WARE & RBI Sachet",
+    "publication_date": "2026-01-16",
+    "source_url": "https://sachet.rbi.org.in/",
+    "key_indicators": [
+      "Phone call offering instant 5G SIM upgrade or warning of eSIM deactivation",
+      "Request to read back a 20-digit SIM number or SMS confirmation code",
+      "Sudden loss of mobile network signal ('No Service') followed by bank debit alerts"
+    ],
+    "safety_steps": [
+      "Never share eSIM activation QR codes, SIM serial numbers, or telecom OTPs over a call.",
+      "If your phone suddenly loses signal unexpectedly, contact your telecom operator and freeze bank accounts immediately.",
+      "Call 1930 right away for any financial loss and report at cybercrime.gov.in.",
+      "Report the impersonator's number via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-033",
+    "title": "Viral 'PM Free Laptop Yojana' Non-Gov Registration Link Hoax",
+    "category": "Fake Govt Subsidy & Scheme Links",
+    "reference_passage": "A viral WhatsApp forward claims the Government of India is distributing free laptops to college students under 'PM Free Laptop Yojana 2026', directing users to a .xyz or .blogspot link that harvests Aadhaar/bank data and forces sharing to 10 groups. पीएम मुफ्त लैपटॉप योजना के नाम पर फर्जी .xyz लिंक से छात्रों का डेटा चुराना।",
+    "source_id": "pib_fact_check",
+    "source_name": "Press Information Bureau (PIB) Fact Check",
+    "publication_date": "2025-10-09",
+    "source_url": "https://pib.gov.in/",
+    "key_indicators": [
+      "Website ends in .blogspot.com, .xyz, .site, or .online instead of .gov.in",
+      "Requirement to forward the message to 10 WhatsApp groups to unlock eligibility",
+      "PIB Fact Check confirms no central free laptop scheme exists on private domains"
+    ],
+    "safety_steps": [
+      "Do not enter Aadhaar, phone number, or bank details on non-'.gov.in' portals.",
+      "Verify genuine government schemes strictly on myscheme.gov.in or pib.gov.in.",
+      "If any financial loss occurred, call 1930 immediately or report on cybercrime.gov.in.",
+      "Report the suspicious forward link via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-034",
+    "title": "Fake PM Surya Ghar Muft Bijli Yojana Rs 2,500 Survey Fee Website",
+    "category": "Fake Govt Subsidy & Scheme Links",
+    "reference_passage": "Lookalike websites mimicking PM Surya Ghar Muft Bijli Yojana promise 100% free rooftop solar panels if homeowners pay a Rs 2,500 'survey and registration fee' via UPI on a private domain. पीएम सूर्य घर मुफ्त बिजली योजना की नकली वेबसाइट पर सोलर सब्सिडी के लिए 2,500 रुपये सर्वे फीस मांगना।",
+    "source_id": "pib_fact_check",
+    "source_name": "Press Information Bureau (PIB) Fact Check",
+    "publication_date": "2025-12-02",
+    "source_url": "https://pib.gov.in/",
+    "key_indicators": [
+      "Lookalike domain impersonating pmsuryaghar.gov.in",
+      "Demand for Rs 1,500–3,000 upfront UPI survey fee for government solar subsidy",
+      "Official registration on pmsuryaghar.gov.in is completely free"
+    ],
+    "safety_steps": [
+      "Apply for rooftop solar subsidies strictly on the official portal pmsuryaghar.gov.in.",
+      "Never pay upfront registration or survey fees via personal UPI links for govt subsidies.",
+      "For financial loss, dial 1930 immediately and report on cybercrime.gov.in.",
+      "Report fake solar subsidy websites and contacts on Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-035",
+    "title": "Viral 'PM Free Silai Machine / Rs 15,000 Monthly Nari Shakti' Reel Hoax",
+    "category": "Fake Govt Subsidy & Scheme Links",
+    "reference_passage": "Short videos and WhatsApp forwards claim every woman holding an Aadhaar card receives Rs 15,000 per month or a free sewing machine under 'PM Nari Shakti / Silai Machine Yojana' upon submitting bank details via a social media bio link. आधार कार्ड वाली महिलाओं को हर महीने 15,000 रुपये या फ्री सिलाई मशीन मिलने का फर्जी वीडियो लिंक।",
+    "source_id": "alt_news",
+    "source_name": "Alt News (IFCN Signatory)",
+    "publication_date": "2025-11-19",
+    "source_url": "https://www.altnews.in/",
+    "key_indicators": [
+      "Social media bio link promising guaranteed Rs 15,000 monthly cash transfers",
+      "Uses edited PM speech clips or AI voiceovers to appear official",
+      "Legitimate artisan toolkits are provided only through pmvishwakarma.gov.in"
+    ],
+    "safety_steps": [
+      "Do not submit Aadhaar or bank account details on links found in Reels/YouTube bios.",
+      "Check authentic women and artisan schemes solely on myscheme.gov.in or pmvishwakarma.gov.in.",
+      "If money was debited after clicking, call 1930 immediately and report at cybercrime.gov.in.",
+      "Report suspicious scam links and messages via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-036",
+    "title": "Fake PM-KISAN / Ayushman Bharat '.apk' Beneficiary Verification Scam",
+    "category": "Fake Govt Subsidy & Scheme Links",
+    "reference_passage": "Fraudsters circulate 'PM_Kisan_Installment.apk' or 'Ayushman_Card_Update.apk' on rural WhatsApp groups, claiming farmers must install the file to receive Rs 2,000 installment arrears while silently stealing UPI/SMS access. पीएम-किसान या आयुष्मान कार्ड अपडेट के नाम पर '.apk' फाइल भेजकर किसानों के खाते खाली करना।",
+    "source_id": "i4c_cybercrime",
+    "source_name": "Indian Cyber Crime Coordination Centre (I4C) / Cyber Dost (MHA)",
+    "publication_date": "2026-01-28",
+    "source_url": "https://cybercrime.gov.in/",
+    "key_indicators": [
+      "WhatsApp forward containing an '.apk' installer named after PM-KISAN or Ayushman Bharat",
+      "Lure of pending Rs 2,000 govt installment or Rs 5 lakh health card update",
+      "Official govt schemes never distribute '.apk' files inside WhatsApp groups"
+    ],
+    "safety_steps": [
+      "Never download or install '.apk' files shared in WhatsApp groups.",
+      "Check PM-KISAN status only on pmkisan.gov.in or via your nearest CSC.",
+      "In case of financial loss, call 1930 immediately and report at cybercrime.gov.in.",
+      "Report the malware-sharing phone number via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-037",
+    "title": "Fake Instant Loan App Contact-List Extortion & Morphed Photo Blackmail",
+    "category": "Loan App & APK Malware Extortion",
+    "reference_passage": "Unregistered 7-day instant loan apps installed via WhatsApp links or APKs harvest your phone contacts and gallery, then extort victims with morphed nude photos sent to family members even after the inflated loan is repaid. 7 दिन वाले फर्जी लोन ऐप से कॉन्टैक्ट लिस्ट चुराकर मॉर्फ्ड फोटो भेजने की धमकी देकर ब्लैकमेल करना।",
+    "source_id": "rbi_beaware",
+    "source_name": "Reserve Bank of India — BE(A)WARE & RBI Sachet",
+    "publication_date": "2025-10-14",
+    "source_url": "https://sachet.rbi.org.in/",
+    "key_indicators": [
+      "7-day repayment cycle with 30%–50% upfront deduction and unlisted APK download",
+      "App demands mandatory Contacts, Gallery, and Call-log permissions",
+      "Abusive WhatsApp threats from international numbers using morphed images"
+    ],
+    "safety_steps": [
+      "Borrow only from RBI-regulated banks and NBFCs listed on RBI's official directory.",
+      "Do not keep paying extortion demands after repayment—preserve screenshots of threats.",
+      "For financial loss or harassment, call 1930 immediately and report at cybercrime.gov.in.",
+      "Report the blackmail numbers via Chakshu at sancharsaathi.gov.in."
+    ]
+  },
+  {
+    "id": "PAT-038",
+    "title": "Deepfake Celebrity / SEBI Institutional IPO Stock-Tip WhatsApp Group Scam",
+    "category": "Deepfake & Investment Fraud",
+    "reference_passage": "Facebook/Instagram ads featuring AI deepfake videos of business leaders or SEBI analysts invite investors into VIP WhatsApp groups offering 'institutional block-trade IPO allotments' via a fake brokerage app that steals deposits. मशहूर उद्योगपतियों के डीपफेक वीडियो से वीआईपी व्हाट्सएप स्टॉक ट्रेडिंग ग्रुप में जोड़कर नकली आईपीओ ऐप से ठगी करना।",
+    "source_id": "boom_factcheck",
+    "source_name": "BOOM FactCheck (IFCN Signatory)",
+    "publication_date": "2026-02-14",
+    "source_url": "https://www.boomlive.in/fact-check",
+    "key_indicators": [
+      "Sponsored social ad with lip-synced deepfake video of a financial celebrity or CEO",
+      "VIP WhatsApp group run by a 'professor' and 'assistant' guaranteeing 200% IPO allotment profits",
+      "Deposits requested to unrelated third-party current accounts instead of verified ASBA/SEBI brokers"
+    ],
+    "safety_steps": [
+      "Never invest via WhatsApp stock-tip groups or sideloaded 'institutional trading' apps.",
+      "Verify broker registration directly on sebi.gov.in before transferring funds.",
+      "If money was transferred, dial 1930 immediately and file a complaint at cybercrime.gov.in.",
+      "Report the fraudulent WhatsApp group admins and numbers on Chakshu at sancharsaathi.gov.in."
+    ]
+  }
+]

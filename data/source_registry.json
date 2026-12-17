@@ -1,0 +1,72 @@
+[
+  {
+    "source_id": "i4c_cybercrime",
+    "name": "Indian Cyber Crime Coordination Centre (I4C) / Cyber Dost (MHA)",
+    "short_name": "I4C / Cyber Dost",
+    "source_type": "official_government",
+    "authority_level": "primary_official",
+    "url": "https://cybercrime.gov.in/",
+    "helpline": "1930",
+    "description": "Ministry of Home Affairs national cybercrime coordination centre, Cyber Dost advisories, and National Cyber Crime Reporting Portal."
+  },
+  {
+    "source_id": "rbi_beaware",
+    "name": "Reserve Bank of India — BE(A)WARE & RBI Sachet",
+    "short_name": "RBI BE(A)WARE",
+    "source_type": "financial_regulator",
+    "authority_level": "primary_official",
+    "url": "https://sachet.rbi.org.in/",
+    "helpline": "14440",
+    "description": "RBI's official BE(A)WARE handbook on modus operandi of financial fraudsters and RBI Sachet warning portal."
+  },
+  {
+    "source_id": "pib_fact_check",
+    "name": "Press Information Bureau (PIB) Fact Check",
+    "short_name": "PIB Fact Check",
+    "source_type": "official_fact_check",
+    "authority_level": "primary_official",
+    "url": "https://pib.gov.in/",
+    "helpline": null,
+    "description": "Government of India's official fact-checking unit debunking fake government schemes, exam leaks, and impersonated notices."
+  },
+  {
+    "source_id": "sanchar_saathi_chakshu",
+    "name": "Department of Telecommunications (DoT) — Sanchar Saathi Chakshu",
+    "short_name": "Chakshu (DoT)",
+    "source_type": "telecom_regulator",
+    "authority_level": "primary_official",
+    "url": "https://sancharsaathi.gov.in/",
+    "helpline": "1930",
+    "description": "DoT Sanchar Saathi portal and Chakshu facility for reporting suspected fraud communications via call, SMS, or WhatsApp."
+  },
+  {
+    "source_id": "npci_upi_safety",
+    "name": "National Payments Corporation of India (NPCI) — UPI Safety",
+    "short_name": "NPCI UPI Safety",
+    "source_type": "payment_network",
+    "authority_level": "primary_official",
+    "url": "https://www.npci.org.in/what-we-do/upi/safety-guidelines",
+    "helpline": "1930",
+    "description": "Official NPCI advisories on UPI collect-request fraud, QR code scams, and PIN safety."
+  },
+  {
+    "source_id": "boom_factcheck",
+    "name": "BOOM FactCheck (IFCN Signatory)",
+    "short_name": "BOOM",
+    "source_type": "attributed_fact_check",
+    "authority_level": "secondary_attributed",
+    "url": "https://www.boomlive.in/fact-check",
+    "helpline": null,
+    "description": "Attributed independent Indian fact-checking newsroom tracking viral WhatsApp hoaxes, deepfakes, and scam advisories."
+  },
+  {
+    "source_id": "alt_news",
+    "name": "Alt News (IFCN Signatory)",
+    "short_name": "Alt News",
+    "source_type": "attributed_fact_check",
+    "authority_level": "secondary_attributed",
+    "url": "https://www.altnews.in/",
+    "helpline": null,
+    "description": "Attributed Indian fact-checking organization documenting viral misinformation, deepfake health claims, and financial hoaxes."
+  }
+]
