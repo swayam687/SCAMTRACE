@@ -7,12 +7,18 @@
 
 > **Why Embeddings-Only Beats LLMs for Scam Defense:** In cybercrime, generative LLMs hallucinate fake legal advice, invent wrong helpline numbers, or project false confidence. SCAMTRACE is **zero-hallucination, deterministic, and evidence-first**—every citizen warning and action step is grounded verbatim in an indexed official **I4C, RBI, or PIB** advisory.
 
+### The Real-World Problem: Native-Language Scams vs. General AI Chatbots
+
+* **Why Scammers Use Native Languages:** Fraudsters intentionally send WhatsApp and SMS lures in the victim's own mother tongue (*e.g., an urgent Tamil power-cut notice, a Kannada Digital Arrest threat, or Hinglish Bank KYC panic*) because regional phrasing feels genuine and catches families and elders off guard.
+* **Why ChatGPT & Generic AI Bots Fall Short:** General-purpose LLMs face Indic script/slang barriers, add multi-step translation fragility, risk hallucinating legal guidance, and carry **high token costs and latency** when analyzing millions of citizen forwards across India.
+* **Why BharatGen Param 2 Embedding Solves Both:** **Param 2 Embedding** understands all **22 scheduled Indian languages + English** natively in one vector space—matching a Tamil, Kannada, or Hindi forward directly against an English I4C/RBI advisory with **zero generative token bloat** and **tiny compute cost**. SCAMTRACE then displays **short, crystal-clear action suggestions in the user's own language** across 10 localized UI scripts (`Call 1930`, `Report on Chakshu`, and official proof).
+
 ---
 
 ## Live Demo, Visual Proof & 5-Stage Judge Walkthrough
 
-- **Live Web App (Vercel):** `https://<your-vercel-app>.vercel.app` *(placeholder — deploy `frontend/` using [frontend/vercel.json](frontend/vercel.json))*
-- **Backend API Health (Render):** `https://<your-render-api>.onrender.com/health` *(placeholder — deploy repo root using [render.yaml](render.yaml))* — **(Note: Render free tier may take 30–50s to wake up on the first request.)**
+- **Live Web App (Vercel):** https://scamtrace1.vercel.app
+- **Backend API Health (Render):** https://scamtrace-5m6c.onrender.com/health — **(Note: Render free tier may take 30–50s to wake up on the first request.)**
 - **5-Step Walkthrough Video (`extra/`):** [extra/scamtrace-5step-walkthrough.webm](extra/scamtrace-5step-walkthrough.webm) *(no-voiceover screen recording clicking through the full 5-step judge flow)*
 - **Post-9 PM / API Expiry Resilience:** Pre-computed Param 2 query vectors for all 6 built-in demo samples (`SMP-01`–`SMP-06`) are stored in [data/sample_vectors.json](data/sample_vectors.json). If the event API key returns HTTP `401`/`403` after submissions close, `Param2Client` automatically falls back to the cached Param 2 vector for built-in samples and surfaces a visible **`Cached Param 2 vector — event API key expired`** badge in Citizen View so judges can run the entire 5-step walkthrough anytime. *(Custom user messages still require an active key and fail closed with HTTP `502` rather than fabricating matches.)*
 
