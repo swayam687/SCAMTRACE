@@ -56,6 +56,7 @@ class RetrievalResult:
     matches: list[PatternMatch]
     applied_filters: dict[str, str | None]
     query_vector: np.ndarray
+    used_cached_sample: bool = False
 
     def to_dict(self, include_vector: bool = False) -> dict[str, Any]:
         """Serialize retrieval result for API responses."""
@@ -66,6 +67,7 @@ class RetrievalResult:
             "top_score": round(self.top_score, 4),
             "matches": [m.to_dict() for m in self.matches],
             "applied_filters": self.applied_filters,
+            "used_cached_sample": self.used_cached_sample,
         }
         if include_vector:
             payload["query_vector"] = self.query_vector.tolist()
@@ -177,13 +179,13 @@ class RetrievalService:
         """Embed scrubbed query via embed_query(), filter metadata, and return Top-K references."""
         vectors, patterns = self._load_index()
 
-        q_vec = (
-            query_vector
-            if query_vector is not None
-            else await self.param2_client.embed_query(
+        if query_vector is not None:
+            q_vec = query_vector
+            used_cached_sample = False
+        else:
+            q_vec, used_cached_sample = await self.param2_client.embed_query_with_meta(
                 scrubbed_query, dimensions=settings.param2_dimensions
             )
-        )
 
         cat_filter = category.strip() if category and category.strip() else None
         src_filter = source_id.strip() if source_id and source_id.strip() else None
@@ -211,6 +213,7 @@ class RetrievalService:
                 matches=[],
                 applied_filters=applied_filters,
                 query_vector=q_vec,
+                used_cached_sample=used_cached_sample,
             )
 
         sub_vectors = vectors[candidate_indices]
@@ -251,4 +254,5 @@ class RetrievalService:
             matches=matches,
             applied_filters=applied_filters,
             query_vector=q_vec,
+            used_cached_sample=used_cached_sample,
         )

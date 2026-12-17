@@ -315,6 +315,14 @@ export default function CitizenView({ t, samples }) {
                       <span>{t.privacyProtected}</span>
                     </p>
                   )}
+
+                  {result.is_cached_sample_fallback && (
+                    <div className="pt-0.5">
+                      <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-300 dark:border-amber-500/40 bg-amber-50 dark:bg-amber-950/40 px-2.5 py-0.5 text-[11px] font-medium text-amber-900 dark:text-amber-200">
+                        {result.cache_notice || "Cached Param 2 vector — event API key expired"}
+                      </span>
+                    </div>
+                  )}
                 </div>
               )}
 

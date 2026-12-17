@@ -2,15 +2,58 @@
 
 from __future__ import annotations
 
+import hashlib
+import json
 import os
+from functools import lru_cache
 from typing import Any
 
 import httpx
 import numpy as np
 
-from backend.config import settings
+from backend.config import DATA_DIR, settings
 
 DEFAULT_QUERY_INSTRUCTION = "Retrieve text based on user query."
+SAMPLE_VECTORS_PATH = DATA_DIR / "sample_vectors.json"
+
+
+@lru_cache(maxsize=1)
+def _load_sample_vector_map() -> dict[str, np.ndarray]:
+    """Load pre-computed Param 2 sample vectors indexed by SHA-256 of normalized text."""
+    if not SAMPLE_VECTORS_PATH.exists():
+        return {}
+    try:
+        payload = json.loads(SAMPLE_VECTORS_PATH.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+    lookup: dict[str, np.ndarray] = {}
+    for entry in payload.get("samples", []):
+        vec_raw = entry.get("vector")
+        if not isinstance(vec_raw, list) or not vec_raw:
+            continue
+        vec = l2_normalize(np.array(vec_raw, dtype=np.float32))
+        for key_field in ("scrubbed_sha256", "raw_sha256"):
+            digest = entry.get(key_field)
+            if isinstance(digest, str) and digest:
+                lookup[digest] = vec
+    return lookup
+
+
+def lookup_cached_sample_vector(text: str, dimensions: int = 1024) -> np.ndarray | None:
+    """Return exact cached Param 2 vector if text matches a built-in demo sample."""
+    normalized = " ".join(text.strip().split())
+    if not normalized:
+        return None
+    digest = hashlib.sha256(normalized.encode("utf-8")).hexdigest()
+    vec = _load_sample_vector_map().get(digest)
+    if vec is None:
+        return None
+    if vec.shape[0] > dimensions:
+        return l2_normalize(vec[:dimensions])
+    if vec.shape[0] == dimensions:
+        return vec
+    return None
 
 
 class Param2ConfigError(RuntimeError):
@@ -19,6 +62,10 @@ class Param2ConfigError(RuntimeError):
 
 class Param2APIError(RuntimeError):
     """Raised when the Param 2 Embedding API returns an unexpected response."""
+
+    def __init__(self, message: str, status_code: int | None = None) -> None:
+        super().__init__(message)
+        self.status_code = status_code
 
 
 def l2_normalize(vectors: np.ndarray) -> np.ndarray:
@@ -86,7 +133,10 @@ class Param2Client:
             response = await client.post(self.api_url, headers=headers, json=payload)
 
         if response.status_code >= 400:
-            raise Param2APIError(f"Param 2 API returned HTTP {response.status_code}: {response.text}")
+            raise Param2APIError(
+                f"Param 2 API returned HTTP {response.status_code}: {response.text}",
+                status_code=response.status_code,
+            )
 
         body = response.json()
         data = body.get("data")
@@ -97,13 +147,13 @@ class Param2Client:
         embeddings = [item["embedding"] for item in ordered]
         return l2_normalize(np.array(embeddings, dtype=np.float32))
 
-    async def embed_query(
+    async def embed_query_with_meta(
         self,
         text: str,
         instruction: str = DEFAULT_QUERY_INSTRUCTION,
         dimensions: int = 1024,
-    ) -> np.ndarray:
-        """Embed a single user query with an instruction prefix and return a 1D unit vector."""
+    ) -> tuple[np.ndarray, bool]:
+        """Embed query via Param 2 API; fall back to cached sample vectors on HTTP 401/403."""
         if not text or not text.strip():
             raise ValueError("Query text must be non-empty.")
 
@@ -113,8 +163,34 @@ class Param2Client:
             "instruction": instruction,
             "dimensions": dimensions,
         }
-        matrix = await self._post_embeddings(payload)
-        return matrix[0]
+        try:
+            matrix = await self._post_embeddings(payload)
+            return matrix[0], False
+        except Param2APIError as exc:
+            if exc.status_code in (401, 403):
+                cached = lookup_cached_sample_vector(text, dimensions=dimensions)
+                if cached is not None:
+                    return cached, True
+            raise
+        except Param2ConfigError:
+            cached = lookup_cached_sample_vector(text, dimensions=dimensions)
+            if cached is not None:
+                return cached, True
+            raise
+
+    async def embed_query(
+        self,
+        text: str,
+        instruction: str = DEFAULT_QUERY_INSTRUCTION,
+        dimensions: int = 1024,
+    ) -> np.ndarray:
+        """Embed a single user query with an instruction prefix and return a 1D unit vector."""
+        vec, _ = await self.embed_query_with_meta(
+            text=text,
+            instruction=instruction,
+            dimensions=dimensions,
+        )
+        return vec
 
     async def embed_documents(
         self,

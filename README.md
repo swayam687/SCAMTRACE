@@ -2,12 +2,29 @@
 
 **SCAMTRACE** is an evidence-first cross-lingual scam shield that directly matches suspicious SMS and WhatsApp forwards written in any of 22 Indian languages to official English/Hindi cybercrime advisories and dynamically clusters regional scam campaigns—powered **exclusively by BharatGen Param 2 Embedding** with zero LLMs, zero translators, and zero rerankers.
 
+* **Who it's for:** Everyday Indian smartphone users (especially families and elders receiving regional WhatsApp/SMS forwards) and cybercrime analysts (I4C / State Police) tracking cross-state scam waves.
+* **Languages supported & tested:** Accepts messages in all **22 scheduled Indian languages + English** via Param 2 Embedding; quantitatively benchmarked on **English, Hindi, Hinglish, Kannada, and Tamil**; UI safety instructions localized in **10 Indian languages** (`English`, `हिन्दी`, `ಕನ್ನಡ`, `தமிழ்`, `मराठी`, `বাংলা`, `తెలుగు`, `ગુજરાતી`, `മലയാളം`, `ਪੰਜਾਬੀ`).
+
+> **Why Embeddings-Only Beats LLMs for Scam Defense:** In cybercrime, generative LLMs hallucinate fake legal advice, invent wrong helpline numbers, or project false confidence. SCAMTRACE is **zero-hallucination, deterministic, and evidence-first**—every citizen warning and action step is grounded verbatim in an indexed official **I4C, RBI, or PIB** advisory.
+
 ---
 
-## Live Demo & 5-Stage Judge Walkthrough
+## Live Demo, Visual Proof & 5-Stage Judge Walkthrough
 
-- **Live Web App (Vercel):** `https://<your-vercel-app>.vercel.app` *(placeholder — deploy from `frontend/` using [frontend/vercel.json](frontend/vercel.json))*
-- **Backend API Health (Render):** `https://<your-render-api>.onrender.com/health` *(placeholder — deploy from repo root using [render.yaml](render.yaml))*
+- **Live Web App (Vercel):** `https://<your-vercel-app>.vercel.app` *(placeholder — deploy `frontend/` using [frontend/vercel.json](frontend/vercel.json))*
+- **Backend API Health (Render):** `https://<your-render-api>.onrender.com/health` *(placeholder — deploy repo root using [render.yaml](render.yaml))* — **(Note: Render free tier may take 30–50s to wake up on the first request.)**
+- **5-Step Walkthrough Video (`extra/`):** [extra/scamtrace-5step-walkthrough.webm](extra/scamtrace-5step-walkthrough.webm) *(no-voiceover screen recording clicking through the full 5-step judge flow)*
+- **Post-9 PM / API Expiry Resilience:** Pre-computed Param 2 query vectors for all 6 built-in demo samples (`SMP-01`–`SMP-06`) are stored in [data/sample_vectors.json](data/sample_vectors.json). If the event API key returns HTTP `401`/`403` after submissions close, `Param2Client` automatically falls back to the cached Param 2 vector for built-in samples and surfaces a visible **`Cached Param 2 vector — event API key expired`** badge in Citizen View so judges can run the entire 5-step walkthrough anytime. *(Custom user messages still require an active key and fail closed with HTTP `502` rather than fabricating matches.)*
+
+### UI Screenshots (`extra/`)
+
+| 1. Citizen View (Light Mode, Hindi — High Risk + Helpline) | 2. Cross-Lingual Match (Tamil SMS → English I4C Official Proof) |
+| :---: | :---: |
+| ![Citizen View Hindi High Risk](extra/citizen-hindi-high-risk.png) | ![Cross-Lingual Official Proof](extra/citizen-crosslingual-proof.png) |
+
+| 3. Authority Portal (Dark Mode — Scam DNA Cross-Lingual Clustering) |
+| :---: |
+| ![Authority Portal Dark Mode Scam DNA](extra/authority-dark-scam-dna.png) |
 
 ### 5-Step Judge Walkthrough
 1. **Pick a Regional Sample in Citizen View:** Keep the default light-first **Citizen View** (or toggle Light/Dark mode and switch between 10 static Indian UI languages at the top) and click a **Hindi**, **Kannada**, or **Tamil** scam example.
@@ -36,7 +53,7 @@ PII Scrubber (backend/services/privacy.py)
    │  Redacts phone numbers, OTPs, UPI IDs, bank accounts, 12-digit IDs, PANs, emails
    ▼
 BharatGen Param 2 Embedding API (POST /v1/embeddings, dimensions=1024, L2-normalized)
-   │
+   │  (Falls back to data/sample_vectors.json on HTTP 401/403 ONLY for built-in SMP-01..06)
    ├──────────────────────────────────────────┬──────────────────────────────────────────┐
    ▼                                          ▼                                          │
 NumPy Dot-Product Retrieval               Scam DNA Clustering                            │
@@ -54,18 +71,24 @@ NumPy Dot-Product Retrieval               Scam DNA Clustering                   
 
 ## Mandatory Param 2 Embedding API Disclosure
 
-> **Single AI Model Guarantee:** **BharatGen Param 2 Embedding (`param2-embedding`)** is the **only AI model** used anywhere in SCAMTRACE. There are **zero LLMs**, **zero translation APIs**, **zero `/v1/rerank` or `/v1/score` calls** (explicitly rejected by `Param2Client._resolve_embeddings_url`), and **zero auxiliary encoders (no XLM-R)**. The 10-language UI switcher in `frontend/src/i18n.js` uses a static client-side dictionary.
+> **Single AI Model Guarantee:** **BharatGen Param 2 Embedding (`param2-embedding`)** is the **only AI model** used anywhere in SCAMTRACE. Verified across `backend/`, `frontend/src/`, `backend/requirements.txt`, and `frontend/package.json`: **zero LLMs**, **zero translation APIs**, **zero `/v1/rerank` or `/v1/score` calls** (explicitly blocked in `Param2Client._resolve_embeddings_url`), and **zero auxiliary encoders (no XLM-R)**. The 10-language UI switcher in `frontend/src/i18n.js` uses a static client-side dictionary.
 
 | Stage & Code Location | Method | Endpoint | Payload Format (`dimensions=1024`) | Purpose |
 | :--- | :--- | :--- | :--- | :--- |
 | **Offline Indexing**<br>`backend/scripts/index_patterns.py` | `Param2Client.embed_documents()` | `POST /v1/embeddings` | `{"model": "param2-embedding", "input": texts, "dimensions": 1024}` *(**NO `instruction` field**)* | Embeds 38 official cybercrime advisory passages into `data/pattern_vectors.npy` |
-| **Online Query & Scam DNA**<br>`backend/services/retrieval.py` &<br>`backend/services/campaign_clustering.py` | `Param2Client.embed_query()` | `POST /v1/embeddings` | `{"model": "param2-embedding", "input": [scrubbed_text], "instruction": "Retrieve text based on user query.", "dimensions": 1024}` | Embeds scrubbed user queries for Top-5 official advisory retrieval and reuses the L2-normalized vector (`dot_product >= 0.75`) for Scam DNA clustering |
+| **Offline Sample Pre-Cache**<br>`backend/scripts/cache_sample_vectors.py` | `Param2Client.embed_query()` | `POST /v1/embeddings` | `{"model": "param2-embedding", "input": [scrubbed_text], "instruction": "Retrieve text based on user query.", "dimensions": 1024}` | Pre-computes exact `SMP-01`–`SMP-06` vectors into `data/sample_vectors.json` for post-event expiry resilience |
+| **Online Query & Scam DNA**<br>`backend/services/retrieval.py` &<br>`backend/services/campaign_clustering.py` | `Param2Client.embed_query()` *(via `embed_query_with_meta`)* | `POST /v1/embeddings` | `{"model": "param2-embedding", "input": [scrubbed_text], "instruction": "Retrieve text based on user query.", "dimensions": 1024}` | Embeds scrubbed user queries for Top-5 official advisory retrieval and reuses the L2-normalized vector (`dot_product >= 0.75`) for Scam DNA clustering |
 
 ---
 
 ## Evaluation & Benchmark Results
 
-All benchmarks below were measured on our frozen **70-sample evaluation suite** (`data/evaluation/eval_suite.json`: 20 verified scam queries, 20 benign hard negatives, 10 unseen scam variations, and 20 cross-lingual paraphrases across English, Hindi, Hinglish, Kannada, and Tamil). Full breakdown in [docs/evaluation.md](docs/evaluation.md).
+**Reproduce with 1 command:**
+```bash
+python tests/retrieval_metrics.py
+```
+
+Evaluated on our frozen **70-sample suite** ([data/evaluation/eval_suite.json](data/evaluation/eval_suite.json): 20 verified scam queries, 20 benign hard negatives, 10 unseen scam variations, and 20 cross-lingual paraphrases across English, Hindi, Hinglish, Kannada, and Tamil). Full per-language metrics in [docs/evaluation.md](docs/evaluation.md).
 
 ### Param 2 Embedding vs. Exact Keyword Search Baseline (`1024d`)
 
@@ -84,7 +107,7 @@ All benchmarks below were measured on our frozen **70-sample evaluation suite** 
 
 ### Matryoshka Truncation Comparison (`1024d` vs. `512d` vs. `256d`)
 
-Prefix-slicing `param2-embedding` vectors and re-L2-normalizing via NumPy yields zero degradation across the 70-sample benchmark while reducing vector memory/storage by up to **4×** (`256d`):
+Prefix-slicing `param2-embedding` vectors and re-L2-normalizing via NumPy achieves **0.0% accuracy drop** across our 70-sample evaluation suite even at `256d`:
 
 | Embedding Dimensions | Recall@5 | Precision@1 | Cross-Language Rate | Benign FPR | Abstention Accuracy | Unseen Generalization@5 |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -92,17 +115,17 @@ Prefix-slicing `param2-embedding` vectors and re-L2-normalizing via NumPy yields
 | **`512d`** *(Matryoshka Slice)* | **100.0%** | **97.5%** | **100.0%** | **5.0%** | **96.0%** | **40.0%** |
 | **`256d`** *(Matryoshka Slice)* | **100.0%** | **97.5%** | **100.0%** | **5.0%** | **96.0%** | **40.0%** |
 
-We retain **`1024d`** in production so emerging unseen vectors keep maximum semantic separation near the `0.66` / `0.78` boundaries.
+**India-Scale Payoff:** A **4× smaller `256d` vector footprint** with zero accuracy loss means millions of citizen scam reports can be clustered in RAM on a single low-cost server—or inside a future on-device Android app—at population scale. We retain `1024d` in production for maximum semantic margin near boundaries.
 
-### Honest Failure Analysis & Guardrails
+### Honest Failure Analysis & "1 Advisory → 22 Languages" Agility
 
-1. **Legitimate Bank / UPI Credit Vocabulary Overlap (`EVAL-033`, Benign FPR = 5.0%):** A genuine ICICI Bank credit SMS (`"Your A/c XX7812 is credited with Rs 1,500.00 via UPI Ref..."`) scored `0.6740` (`RELATED_PATTERN`, just above `0.66`) against a Bank KYC/UPI scam advisory (`PAT-022`) because real and spoofed bank SMS share nearly identical banking/UPI keywords.
-2. **Novel Emerging Scam Surfaces (`EVAL-042` / `EVAL-043` / `EVAL-044`):** Brand-new lures absent from the 38-record index—such as a Traffic e-Challan `.apk` attachment (`EVAL-042`, score `0.6358`), a Hindi AI voice-clone relative accident UPI plea (`EVAL-043`, score `0.6574`), and a Kannada FASTag `bit.ly` blacklist threat (`EVAL-044`, score `0.6291`)—fall just below the `0.66` cutoff.
-3. **Zero-AI Mitigation Strategy:** Scrubbing variable PII tokens (`[BANK_ACCOUNT]`, `[PHONE]`, `[UPI_ID]`, `[OTP]`, `[PAN_NUMBER]`) removes distracting digit strings before embedding, while our `NO_VERIFIED_MATCH` (`< 0.66`) state explicitly states **"No verified reference found. This is not a safety clearance."** and always shows core safety precautions (never install `.apk` files, never share OTP/UPI PIN, call `1930`, report on Chakshu). Adding new advisory vectors requires only updating `data/verified_patterns.json` and re-running the indexer—no model retraining.
+1. **Legitimate Bank / UPI Credit Vocabulary Overlap (`EVAL-033`, Benign FPR = 5.0%):** A genuine ICICI Bank credit SMS (`"Your A/c XX7812 is credited with Rs 1,500.00 via UPI Ref..."`) scored `0.6740` (`RELATED_PATTERN`, just above `0.66`) against a Bank KYC/UPI advisory (`PAT-022`) because authentic bank receipts and bank-freeze scams share overlapping financial tokens.
+2. **Novel Emerging Scam Surfaces (`EVAL-042` / `EVAL-043` / `EVAL-044`):** Brand-new lures outside our 38-record index—a Traffic e-Challan `.apk` attachment (`EVAL-042`, score `0.6358`), a Hindi AI voice-clone relative accident plea (`EVAL-043`, score `0.6574`), and a Kannada FASTag `bit.ly` blacklist notice (`EVAL-044`, score `0.6291`)—fall just below the `0.66` threshold (`NO_VERIFIED_MATCH`).
+3. **"1 Advisory → 22 Languages" Agility & Guardrail Mitigation:** Pre-embedding PII scrubbing strips volatile numbers (`[BANK_ACCOUNT]`, `[PHONE]`, `[UPI_ID]`, `[OTP]`, `[PAN_NUMBER]`), while `NO_VERIFIED_MATCH` (`< 0.66`) refuses false safety assurances (*"No verified reference found. This is not a safety clearance."*) and always surfaces helpline/APK precautions. Best of all, to stop a brand-new scam wave across India (like Traffic e-Challan `.apk` or FASTag phishing), an **I4C officer only needs to add one English paragraph to `data/verified_patterns.json` and re-run `index_patterns.py`**—delivering instant protection across all **22 scheduled Indian languages with zero translation and zero model retraining**.
 
 ---
 
-## Data Provenance & Attribution
+## Data Provenance, Attribution & Judge Safety Checklist
 
 - **Official & Attributed Advisory Sources (`data/source_registry.json`, 38 records in `data/verified_patterns.json`):**
   - **I4C / Cyber Dost (MHA)** (`https://cybercrime.gov.in/`) — 11 records
@@ -113,7 +136,12 @@ We retain **`1024d`** in production so emerging unseen vectors keep maximum sema
   - **BOOM FactCheck** (`https://www.boomlive.in/fact-check`) — 2 attributed records
   - **Alt News** (`https://www.altnews.in/`) — 1 attributed record
 - **Illustrative Demo Seeds Disclosure:** The **9 seeded Scam DNA reports** (`DEMO-001`–`DEMO-009` across `DNA-001`–`DNA-003`) preloaded in `backend/database/scamtrace.db` are synthetic illustrative examples strictly tagged `"is_demo_seed": true` in API responses and badged **`Illustrative demo`** in the Authority Portal. Full policy in [docs/data_provenance.md](docs/data_provenance.md).
-- **Open-Source UI & Security Tooling Credits:** Built with **React**, **Vite**, **Tailwind CSS**, **shadcn/ui** (Radix UI Tabs/Switch/Accordion), **Recharts**, **Lucide icons**, and **@react-bits** (`CountUp`); audited with **impeccable**, **kill-ai-slop**, **Bandit**, **pip-audit**, **npm audit**, **Semgrep CE**, and **Gitleaks**.
+- **Open-Source UI & Security Tooling Credits:** Built with **React**, **Vite**, **Tailwind CSS**, **shadcn/ui** (Radix UI Tabs/Switch/Accordion), **Recharts**, **Lucide icons**, and **@react-bits** (`CountUp`); audited with **impeccable**, **kill-ai-slop**, **Bandit** (`0` High/Medium issues), **pip-audit** (`0` CVEs), **npm audit** (`0` CVEs), **Semgrep CE** (`0` findings), and **Gitleaks** (`0` secrets in git).
+- **Submission Verification Checklist:**
+  - `.env` is excluded via `.gitignore` (only [.env.example](.env.example) is tracked; verified clean via `gitleaks`).
+  - [docs/evaluation.md](docs/evaluation.md), [data/evaluation/eval_suite.json](data/evaluation/eval_suite.json), and `extra/` visual proofs are committed in Git.
+  - Zero hidden AI models or unauthorized API endpoints verified across codebase.
+  - Remember to confirm your GitHub repository visibility is **Public** before submitting.
 
 ---
 

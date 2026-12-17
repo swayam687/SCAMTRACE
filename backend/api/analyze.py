@@ -188,6 +188,15 @@ async def analyze_message(payload: AnalyzeRequest, request: Request) -> dict[str
         "top_score": round(retrieval_res.top_score, 4),
         "detected_language": detected_language,
         "detected_script": detected_script,
+        "embedding_source": (
+            "cached_sample_fallback" if retrieval_res.used_cached_sample else "live_api"
+        ),
+        "is_cached_sample_fallback": retrieval_res.used_cached_sample,
+        "cache_notice": (
+            "Cached Param 2 vector — event API key expired"
+            if retrieval_res.used_cached_sample
+            else None
+        ),
         "privacy": {
             "pii_detected": scrub_res.pii_detected,
             "redacted_types": scrub_res.redacted_types,

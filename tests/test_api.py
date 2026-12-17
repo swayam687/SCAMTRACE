@@ -6,6 +6,7 @@ import shutil
 import sys
 from pathlib import Path
 
+import httpx
 from fastapi.testclient import TestClient
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -16,6 +17,7 @@ from backend.api.analyze import analyze_rate_limiter  # noqa: E402
 from backend.database.db import get_db_path  # noqa: E402
 from backend.main import app  # noqa: E402
 from backend.services.campaign_clustering import CampaignClusteringService  # noqa: E402
+from backend.services.param2 import Param2Client  # noqa: E402
 from backend.services.retrieval import NO_VERIFIED_MATCH_NOTICE, RetrievalService  # noqa: E402
 
 
@@ -180,3 +182,45 @@ def test_security_hardening_max_length_cors_headers_and_rate_limit(tmp_path: Pat
         assert limited_res.status_code == 429
         assert "Retry-After" in limited_res.headers
         analyze_rate_limiter.reset()
+
+
+def test_expired_api_key_falls_back_for_built_in_samples_only(tmp_path: Path) -> None:
+    """Verify HTTP 401 falls back to cached Param 2 vector for built-in samples, never arbitrary text."""
+    def _expired_handler(_: httpx.Request) -> httpx.Response:
+        return httpx.Response(401, json={"error": "Event API key expired"})
+
+    expired_client = Param2Client(
+        api_url="https://api-3cf4b59f.bharatgen.com/v1/embeddings",
+        api_key="expired-key",
+        transport=httpx.MockTransport(_expired_handler),
+    )
+
+    with _make_isolated_client(tmp_path) as client:
+        app.state.retrieval_service = RetrievalService(
+            db_path=tmp_path / "scamtrace_api_test.db",
+            param2_client=expired_client,
+        )
+        app.state.clustering_service = CampaignClusteringService(
+            db_path=tmp_path / "scamtrace_api_test.db",
+            param2_client=expired_client,
+        )
+
+        samples = client.get("/api/samples").json()["samples"]
+        fallback_res = client.post(
+            "/api/analyze",
+            json={"message": samples[0]["message"], "save_to_dna": False},
+        )
+        assert fallback_res.status_code == 200
+        fb_body = fallback_res.json()
+        assert fb_body["is_cached_sample_fallback"] is True
+        assert fb_body["embedding_source"] == "cached_sample_fallback"
+        assert fb_body["cache_notice"] == "Cached Param 2 vector — event API key expired"
+        assert fb_body["matches"][0]["id"] == "PAT-001"
+        assert fb_body["match_state"] == "KNOWN_REFERENCE_MATCH"
+
+        custom_res = client.post(
+            "/api/analyze",
+            json={"message": "Brand new unknown message that is not in cache", "save_to_dna": False},
+        )
+        assert custom_res.status_code == 502
+        assert "Event API key expired" not in custom_res.json()["detail"]
